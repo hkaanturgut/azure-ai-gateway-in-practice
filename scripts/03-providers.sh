@@ -9,8 +9,8 @@ for role in primary secondary; do
   name=$(jq -r ".${role}AccountName.value" "$B")
   id=$(jq -r ".${role}AccountId.value" "$B")
   step "Import $role backend $name"
-  az aigateway model-provider create "${GW[@]}" --name "$name" --foundry-resource-id "$id" -o json \
-    | tee "$SECRETS/provider-$role.json" | jq '{roleAssignmentId, summary: (.summary // .properties // "see file")}'
+  az aigateway model-provider create "${GW[@]}" --name "$name" --foundry-resource-id "$id" --import-models -o json \
+    | tee "$SECRETS/provider-$role.json" | jq .
 done
 
 step "Imported models"

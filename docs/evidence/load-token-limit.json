@@ -1,0 +1,265 @@
+{
+  "args": {
+    "n": 8,
+    "concurrency": 1,
+    "max_tokens": 100,
+    "model": "chat",
+    "label": "token-limit"
+  },
+  "summary": {
+    "200": 5,
+    "429": 3
+  },
+  "tokens": 182,
+  "results": [
+    {
+      "i": 0,
+      "status": 200,
+      "ms": 1226,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "9",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "6",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "a7341e11-3d5d-4385-a443-b1410a54e586",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 17,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 6,
+          "engine_ttft_ms": 36,
+          "engine_ttlt_ms": 143,
+          "pre_inference_ms": 75,
+          "service_tbt_ms": 9,
+          "service_ttft_ms": 482,
+          "service_ttlt_ms": 634,
+          "user_visible_ttft_ms": 407
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 35
+      }
+    },
+    {
+      "i": 1,
+      "status": 200,
+      "ms": 1218,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "8",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "10",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "b98f0145-9952-488a-9f59-d5df175013c1",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 38
+      }
+    },
+    {
+      "i": 2,
+      "status": 200,
+      "ms": 871,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "7",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "15",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "ed9a50ce-0a7e-48d5-87ab-136f710cd9f5",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 17,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 27,
+          "engine_ttlt_ms": 148,
+          "pre_inference_ms": 61,
+          "service_tbt_ms": 10,
+          "service_ttft_ms": 471,
+          "service_ttlt_ms": 642,
+          "user_visible_ttft_ms": 410
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 35
+      }
+    },
+    {
+      "i": 3,
+      "status": 200,
+      "ms": 1168,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "7",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "20",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "45ee75af-21c0-4747-8429-9754179ece9c",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 18,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 28,
+          "engine_ttlt_ms": 157,
+          "pre_inference_ms": 184,
+          "service_tbt_ms": 9,
+          "service_ttft_ms": 650,
+          "service_ttlt_ms": 821,
+          "user_visible_ttft_ms": 466
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 36
+      }
+    },
+    {
+      "i": 4,
+      "status": 200,
+      "ms": 1029,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "6",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "25",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "2c92a43b-11a2-45bd-9848-0a5ad54ec7eb",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 5,
+          "engine_ttft_ms": 36,
+          "engine_ttlt_ms": 144,
+          "pre_inference_ms": 72,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 484,
+          "service_ttlt_ms": 654,
+          "user_visible_ttft_ms": 412
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 38
+      }
+    },
+    {
+      "i": 5,
+      "status": 429,
+      "ms": 40,
+      "headers": {
+        "retry-after": "9"
+      },
+      "usage": null,
+      "error": {
+        "statusCode": 429,
+        "message": "Token limit is exceeded. Try again in 9 seconds."
+      }
+    },
+    {
+      "i": 6,
+      "status": 429,
+      "ms": 37,
+      "headers": {
+        "retry-after": "9"
+      },
+      "usage": null,
+      "error": {
+        "statusCode": 429,
+        "message": "Token limit is exceeded. Try again in 9 seconds."
+      }
+    },
+    {
+      "i": 7,
+      "status": 429,
+      "ms": 39,
+      "headers": {
+        "retry-after": "9"
+      },
+      "usage": null,
+      "error": {
+        "statusCode": 429,
+        "message": "Token limit is exceeded. Try again in 9 seconds."
+      }
+    }
+  ]
+}

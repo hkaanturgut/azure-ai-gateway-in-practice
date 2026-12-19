@@ -1,0 +1,8 @@
+1 200 x-cost-per-month-consumed: 0.000171000  
+2 200 x-cost-per-month-consumed: 0.000207000  
+3 403 x-cost-per-month-retry-after: 1116309 x-cost-per-month-consumed: 0.000000000  { "statusCode": 403, "message": "LLM cost quota is exceeded. Try again in 12 days, 22 hours, 5 minutes, and 9 seconds." }
+4 403 x-cost-per-month-retry-after: 1116306 x-cost-per-month-consumed: 0.000000000  { "statusCode": 403, "message": "LLM cost quota is exceeded. Try again in 12 days, 22 hours, 5 minutes, and 6 seconds." }
+5 403 x-cost-per-month-retry-after: 1116303 x-cost-per-month-consumed: 0.000000000  { "statusCode": 403, "message": "LLM cost quota is exceeded. Try again in 12 days, 22 hours, 5 minutes, and 3 seconds." }
+6 403 x-cost-per-month-retry-after: 1116300 x-cost-per-month-consumed: 0.000000000  { "statusCode": 403, "message": "LLM cost quota is exceeded. Try again in 12 days, 22 hours, and 5 minutes." }
+7 403 x-cost-per-month-retry-after: 1116297 x-cost-per-month-consumed: 0.000000000  { "statusCode": 403, "message": "LLM cost quota is exceeded. Try again in 12 days, 22 hours, 4 minutes, and 57 seconds." }
+8 403 x-cost-per-month-retry-after: 1116293 x-cost-per-month-consumed: 0.000000000  { "statusCode": 403, "message": "LLM cost quota is exceeded. Try again in 12 days, 22 hours, 4 minutes, and 53 seconds." }

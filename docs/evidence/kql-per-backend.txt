@@ -1,0 +1,3 @@
+-------------  ---------------------------------------------------------  -------  ----  -----------
+PrimaryResult  https://aigw-primary-np77bh.cognitiveservices.azure.com    25       20    5
+PrimaryResult  https://aigw-secondary-dphrh3.cognitiveservices.azure.com  17       11    6

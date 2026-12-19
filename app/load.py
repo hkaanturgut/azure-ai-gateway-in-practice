@@ -28,7 +28,7 @@ KEEP = ("retry-after", "x-ratelimit", "x-ms-region", "x-ms-request-id", "apim-re
 async def one(client: httpx.AsyncClient, i: int, model: str, max_tokens: int) -> dict:
     body = {
         "model": model,
-        "max_tokens": max_tokens,
+        "max_completion_tokens": max_tokens,
         "messages": [{"role": "user", "content": f"Request {i}: write a haiku about API gateways."}],
     }
     t = time.perf_counter()

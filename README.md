@@ -30,15 +30,15 @@ Companion repo for the blog post and 5-minute video at https://www.hkaanturgut.c
 Backends have **local auth disabled**, so the only way to reach a model is Entra ID, and the only
 identity holding a role is the gateway. Apps can't go around it.
 
-## What it shows
+## What it shows (measured 2026-12-18, see [docs/findings.md](docs/findings.md))
 
-| # | Demo | How | Evidence |
-|---|---|---|---|
-| 1 | One endpoint, one key, stock OpenAI SDK | `scripts/04-key-and-smoke.sh`, `app/chat.py` | `docs/evidence/smoke-*` |
-| 2 | Token limit → 429 | portal step in [docs/policies.md](docs/policies.md), `app/load.py --label limit` | `docs/evidence/load-limit.json` |
-| 3 | Cost limit | portal step | screenshot |
-| 4 | Failover to the second region | alias pool + disable primary, `app/load.py --label failover` | `docs/evidence/load-failover.json` |
-| 5 | Who used how many tokens | OpenTelemetry → App Insights | screenshot |
+| # | Demo | Result |
+|---|---|---|
+| 1 | One endpoint, one key, stock OpenAI SDK | ✅ `model: "chat"`, no region or Foundry URL in the app |
+| 2 | Regional failover | ✅ 40 requests: 11 served by East US 2, then 11 by Sweden Central when the primary hit its quota. No config change |
+| 3 | Token limit | ✅ 429 in ~40 ms "Token limit is exceeded", never reaches the backend |
+| 4 | Cost limit | ✅ 403 "LLM cost quota is exceeded. Try again in 12 days…" |
+| 5 | Per-caller telemetry | ✅ App Insights requests per key and per backend region. ⚠️ No token metrics there; tokens and cost are in response headers |
 
 ## Run it
 
@@ -53,7 +53,8 @@ scripts/02-gateway.sh         # the gateway
 scripts/03-providers.sh       # import both accounts as model providers
 scripts/04-key-and-smoke.sh   # runtime key + first request
 uv run app/chat.py "hello through the gateway"
-# then follow docs/policies.md for limits, failover and telemetry
+scripts/05-alias-and-policies.sh # alias, token + cost limits, App Insights
+uv run app/load.py --n 40 --concurrency 8 --label spillover
 scripts/99-cleanup.sh
 ```
 
@@ -72,7 +73,7 @@ The runtime key is written to `.secrets/gateway.env` (mode 600, gitignored) and 
 
 - Routes: chat completions, responses, embeddings and `/v1/messages` only. Assistants, audio and images stay in APIM.
 - No format translation (APIM's unified model API translates; AI Gateway doesn't).
-- Semantic caching and A2A: not in AI Gateway yet. Use APIM alongside it if you need them.
+- Gateway policies (CLI 1.0.0b36): token limit, cost limit, request rate, IP filter. No content safety or semantic cache; A2A not supported. Use APIM alongside it if you need them.
 - Network mode is fixed at creation. Private endpoints / VNet integration are preview.
 - Canada: Canada East only.
 - Migrating from the APIM `AIGateway` SKU must be done by **2027-01-15**. Resource ID, hostname and key header change.

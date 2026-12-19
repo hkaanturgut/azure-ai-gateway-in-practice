@@ -1,0 +1,31 @@
+HTTP/2 200 
+content-type: application/json
+date: Sat, 19 Dec 2026 01:52:28 GMT
+server: istio-envoy
+vary: Origin
+content-length: 1712
+azureai-fe-is-streaming: False
+azureai-fe-offer-type: paygo
+skip-error-remapping: true
+x-accel-buffering: no
+x-ms-is-spilled-over: false
+x-ms-rai-invoked: true
+x-ms-served-model: gpt-5.4-mini-2026-03-17
+x-ratelimit-abusepenalty-active: False
+x-ratelimit-key: chat
+x-ratelimit-limit-requests: 10
+x-ratelimit-limit-tokens: 10000
+x-ratelimit-remaining-requests: 9
+x-ratelimit-remaining-tokens: 9981
+x-ratelimit-renewalperiod-requests: 60
+x-ratelimit-renewalperiod-tokens: 60
+x-ratelimit-reset-requests: 6
+x-ratelimit-reset-tokens: 0
+x-request-id: bd2fa74f-aa34-40d1-b9fa-7688e09b89e6
+apim-request-id: 92fc8c18-0c92-435c-9eaf-4c225a195911
+x-http2-stream-id: 145
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-ms-region: East US 2
+x-cost-per-month-consumed: 0.000225750
+

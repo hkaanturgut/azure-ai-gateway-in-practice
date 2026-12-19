@@ -20,11 +20,14 @@ umask 077
 echo "Wrote $SECRETS/gateway.env"
 
 set -a; source "$SECRETS/gateway.env"; set +a
-step "Smoke test: POST /chat/completions"
-curl -sS -D "$EVIDENCE/smoke-headers.txt" -o "$EVIDENCE/smoke-body.json" -w '%{http_code}\n' \
+step "Smoke test: POST /chat/completions (a new key can take ~30 s to work)"
+for attempt in 1 2 3 4 5 6; do
+code=$(curl -sS -D "$EVIDENCE/smoke-headers.txt" -o "$EVIDENCE/smoke-body.json" -w '%{http_code}\n' \
   "$AI_GATEWAY_BASE_URL/chat/completions" \
   -H "Content-Type: application/json" -H "Authorization: Bearer $AI_GATEWAY_API_KEY" \
-  -d "{\"model\":\"$MODEL\",\"messages\":[{\"role\":\"user\",\"content\":\"Give me three uses for an AI gateway in one line each.\"}]}"
+  -d "{\"model\":\"$MODEL\",\"messages\":[{\"role\":\"user\",\"content\":\"Give me three uses for an AI gateway in one line each.\"}]}")
+echo "$code"; [ "$code" != 401 ] && break; sleep 10
+done
 jq '{model, usage, reply: .choices[0].message.content}' "$EVIDENCE/smoke-body.json"
 # Strip anything credential-like from saved headers.
 sed -i '' -E '/^(authorization|set-cookie|api-key)/Id' "$EVIDENCE/smoke-headers.txt"

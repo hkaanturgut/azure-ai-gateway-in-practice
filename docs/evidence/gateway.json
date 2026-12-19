@@ -1,0 +1,7 @@
+{
+  "host": "aigw-demo-<random>.eastus2-01.ai.gateway.azure.com",
+  "location": "eastus2",
+  "sku": "Standard",
+  "state": "Succeeded",
+  "type": "Microsoft.ApiManagement/aigateways"
+}

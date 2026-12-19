@@ -1,0 +1,41 @@
+{
+  "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-aigw-demo/providers/Microsoft.ApiManagement/aigateways/aigw-demo-kt/workspaces/default/aliases/chat",
+  "name": "chat",
+  "properties": {
+    "aliasName": "chat",
+    "backendModels": [
+      {
+        "priority": 0,
+        "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-aigw-demo/providers/Microsoft.ApiManagement/aigateways/aigw-demo-kt/workspaces/default/modelProviders/aigw-primary-np77bh/models/chat",
+        "weight": 100
+      },
+      {
+        "priority": 1,
+        "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-aigw-demo/providers/Microsoft.ApiManagement/aigateways/aigw-demo-kt/workspaces/default/modelProviders/aigw-secondary-dphrh3/models/chat",
+        "weight": 100
+      }
+    ],
+    "gatewayEndpoints": [
+      {
+        "api": "v1/chat/completions",
+        "baseUrl": "https://aigw-demo-<random>.eastus2-01.ai.gateway.azure.com/default/models/openai/v1",
+        "url": "https://aigw-demo-<random>.eastus2-01.ai.gateway.azure.com/default/models/openai/v1/chat/completions"
+      },
+      {
+        "api": "v1/responses",
+        "baseUrl": "https://aigw-demo-<random>.eastus2-01.ai.gateway.azure.com/default/models/openai/v1",
+        "url": "https://aigw-demo-<random>.eastus2-01.ai.gateway.azure.com/default/models/openai/v1/responses"
+      }
+    ],
+    "provisioningState": "Succeeded",
+    "selectionOrder": [
+      "priority"
+    ],
+    "supportedEndpoints": [
+      "/openai/v1/chat/completions",
+      "/openai/v1/responses"
+    ]
+  },
+  "resourceGroup": "rg-aigw-demo",
+  "type": "Microsoft.ApiManagement/aigateways/workspaces/aliases"
+}

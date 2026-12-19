@@ -1,0 +1,1206 @@
+{
+  "args": {
+    "n": 40,
+    "concurrency": 8,
+    "max_tokens": 200,
+    "model": "chat",
+    "label": "limit"
+  },
+  "summary": {
+    "200": 22,
+    "429": 11,
+    "503": 7
+  },
+  "tokens": 818,
+  "results": [
+    {
+      "i": 0,
+      "status": 200,
+      "ms": 1308,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "8",
+        "x-ratelimit-remaining-tokens": "9968",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "11",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "6bdf4158-a908-47c5-9287-9d5cde289b45",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 39,
+          "engine_ttlt_ms": 191,
+          "pre_inference_ms": 79,
+          "service_tbt_ms": 9,
+          "service_ttft_ms": 510,
+          "service_ttlt_ms": 688,
+          "user_visible_ttft_ms": 432
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 38
+      }
+    },
+    {
+      "i": 1,
+      "status": 200,
+      "ms": 1249,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "4",
+        "x-ratelimit-remaining-tokens": "9937",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "35",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "746936aa-34a5-4b3c-baab-e2dcab1dca58",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 40
+      }
+    },
+    {
+      "i": 2,
+      "status": 200,
+      "ms": 1814,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "2",
+        "x-ratelimit-remaining-tokens": "9930",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "47",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "885a9bdd-b565-4c42-b24e-fbd5127e83a4",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 17,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 35
+      }
+    },
+    {
+      "i": 3,
+      "status": 200,
+      "ms": 1164,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "9",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "6",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "d470f8ff-7608-4851-b041-099c4a8bb418",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 18,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 39,
+          "engine_ttlt_ms": 168,
+          "pre_inference_ms": 78,
+          "service_tbt_ms": 9,
+          "service_ttft_ms": 499,
+          "service_ttlt_ms": 669,
+          "user_visible_ttft_ms": 422
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 36
+      }
+    },
+    {
+      "i": 4,
+      "status": 200,
+      "ms": 1109,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "6",
+        "x-ratelimit-remaining-tokens": "9951",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "23",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "fe7b1964-a900-438e-b7b8-ace8d35cb8fb",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 19,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 25,
+          "engine_ttlt_ms": 162,
+          "pre_inference_ms": 188,
+          "service_tbt_ms": 6,
+          "service_ttft_ms": 460,
+          "service_ttlt_ms": 576,
+          "user_visible_ttft_ms": 272
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 37
+      }
+    },
+    {
+      "i": 5,
+      "status": 200,
+      "ms": 2044,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "3",
+        "x-ratelimit-remaining-tokens": "9930",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "41",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "34b38223-5151-42d6-96d7-607faad32536",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 19,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 37
+      }
+    },
+    {
+      "i": 6,
+      "status": 200,
+      "ms": 1308,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "7",
+        "x-ratelimit-remaining-tokens": "9952",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "17",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "e0dc5aa0-5316-463e-9f1b-3183d020536e",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 5,
+          "engine_ttft_ms": 25,
+          "engine_ttlt_ms": 130,
+          "pre_inference_ms": 76,
+          "service_tbt_ms": 5,
+          "service_ttft_ms": 276,
+          "service_ttlt_ms": 377,
+          "user_visible_ttft_ms": 200
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 38
+      }
+    },
+    {
+      "i": 7,
+      "status": 200,
+      "ms": 1086,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "5",
+        "x-ratelimit-remaining-tokens": "9943",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "29",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "9cdc1835-50c8-43f8-ba36-3c29f534bbcb",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 21,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 39
+      }
+    },
+    {
+      "i": 8,
+      "status": 429,
+      "ms": 396,
+      "headers": {
+        "retry-after": "5",
+        "retry-after-ms": "4797",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9961",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "64",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "c17a8524-9ea0-48df-a016-d8db93b24c63",
+        "x-ms-region": "East US 2"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in eastus2 have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 9,
+      "status": 200,
+      "ms": 1174,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "1",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "52",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "733a0ecc-351b-4445-8456-61c4ee3df055",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 6,
+          "engine_ttft_ms": 26,
+          "engine_ttlt_ms": 156,
+          "pre_inference_ms": 86,
+          "service_tbt_ms": 9,
+          "service_ttft_ms": 495,
+          "service_ttlt_ms": 666,
+          "user_visible_ttft_ms": 409
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 38
+      }
+    },
+    {
+      "i": 10,
+      "status": 200,
+      "ms": 833,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "0",
+        "x-ratelimit-remaining-tokens": "9976",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "58",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "d4673e24-69ff-4d69-925b-7f00e0017385",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 17,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 5,
+          "engine_ttft_ms": 23,
+          "engine_ttlt_ms": 118,
+          "pre_inference_ms": 78,
+          "service_tbt_ms": 5,
+          "service_ttft_ms": 285,
+          "service_ttlt_ms": 371,
+          "user_visible_ttft_ms": 207
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 35
+      }
+    },
+    {
+      "i": 11,
+      "status": 429,
+      "ms": 341,
+      "headers": {
+        "retry-after": "5",
+        "retry-after-ms": "4716",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9974",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "64",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "81eeda27-f077-470e-8af3-68c8cae76f05",
+        "x-ms-region": "East US 2"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in eastus2 have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 12,
+      "status": 200,
+      "ms": 733,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9967",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "64",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "092db93f-05b8-427d-bf31-5c5d76648f69",
+        "x-ms-region": "East US 2"
+      },
+      "usage": {
+        "completion_tokens": 23,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 4,
+          "engine_ttft_ms": 24,
+          "engine_ttlt_ms": 131,
+          "pre_inference_ms": 68,
+          "service_tbt_ms": 4,
+          "service_ttft_ms": 268,
+          "service_ttlt_ms": 370,
+          "user_visible_ttft_ms": 200
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 41
+      }
+    },
+    {
+      "i": 13,
+      "status": 429,
+      "ms": 144,
+      "headers": {
+        "retry-after": "5",
+        "retry-after-ms": "4793",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9961",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "64",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "56fddd14-3f21-40c7-b991-f387a617eced",
+        "x-ms-region": "East US 2"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in eastus2 have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 14,
+      "status": 429,
+      "ms": 428,
+      "headers": {
+        "retry-after": "5",
+        "retry-after-ms": "4402",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "64",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "74235775-d2aa-4b73-94e3-4cc1fe5671c8",
+        "x-ms-region": "East US 2"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in eastus2 have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 15,
+      "status": 429,
+      "ms": 393,
+      "headers": {
+        "retry-after": "5",
+        "retry-after-ms": "4401",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "64",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "43010905-660b-4237-b2c7-474ffc2a3f9d",
+        "x-ms-region": "East US 2"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in eastus2 have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 16,
+      "status": 200,
+      "ms": 1630,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "7",
+        "x-ratelimit-remaining-tokens": "9953",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "17",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "c2aca342-bcc2-49d3-97f3-f03c1b0e76a0",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 38
+      }
+    },
+    {
+      "i": 17,
+      "status": 200,
+      "ms": 1532,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "4",
+        "x-ratelimit-remaining-tokens": "9911",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "35",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "e522abe0-52e5-48a9-b0fb-e906f46d01b7",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 15,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 33
+      }
+    },
+    {
+      "i": 18,
+      "status": 200,
+      "ms": 1362,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "5",
+        "x-ratelimit-remaining-tokens": "9923",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "29",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "a0dd6f86-f2f9-41c1-94b6-922a2a92aad6",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 18,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 36
+      }
+    },
+    {
+      "i": 19,
+      "status": 200,
+      "ms": 1210,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "6",
+        "x-ratelimit-remaining-tokens": "9938",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "23",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "d6020c82-885f-4d0d-bc85-e66277cb5261",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 38
+      }
+    },
+    {
+      "i": 20,
+      "status": 200,
+      "ms": 1219,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "3",
+        "x-ratelimit-remaining-tokens": "9904",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "41",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "ae399111-d0b9-4a25-a2cf-dabea75123a9",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 19,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 37
+      }
+    },
+    {
+      "i": 21,
+      "status": 200,
+      "ms": 1234,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "9",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "6",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "a188040e-b0c3-4b35-bfba-c4bfda255b3a",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 38
+      }
+    },
+    {
+      "i": 22,
+      "status": 200,
+      "ms": 1162,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "8",
+        "x-ratelimit-remaining-tokens": "9968",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "11",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "62e878ae-1265-4636-9aa6-33df6acda8ee",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 19,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 37
+      }
+    },
+    {
+      "i": 23,
+      "status": 200,
+      "ms": 1998,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "2",
+        "x-ratelimit-remaining-tokens": "9902",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "47",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "dea52291-2070-4122-8919-76e417a36aa5",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 38
+      }
+    },
+    {
+      "i": 24,
+      "status": 429,
+      "ms": 536,
+      "headers": {
+        "retry-after": "5",
+        "retry-after-ms": "4954",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9958",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "64",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "311769f5-cd62-4d52-9971-3afb3f33a39e",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in swedencentral have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 25,
+      "status": 200,
+      "ms": 771,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "1",
+        "x-ratelimit-remaining-tokens": "9974",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "53",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "7eb117e8-61d7-42d1-8bce-299fc76e5e9c",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 38
+      }
+    },
+    {
+      "i": 26,
+      "status": 200,
+      "ms": 1200,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "0",
+        "x-ratelimit-remaining-tokens": "9961",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "59",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "fe100435-3617-425e-9350-f6ff94d95ef4",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 18,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 36
+      }
+    },
+    {
+      "i": 27,
+      "status": 200,
+      "ms": 1428,
+      "headers": {
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9946",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "65",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "64d2fb37-7d16-4184-b1c5-c888cf9ae531",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": {
+        "completion_tokens": 17,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 35
+      }
+    },
+    {
+      "i": 28,
+      "status": 429,
+      "ms": 242,
+      "headers": {
+        "retry-after": "6",
+        "retry-after-ms": "5120",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9931",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "65",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "4aaa75cc-6fcd-4d22-a985-313a3d11b171",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in swedencentral have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 29,
+      "status": 429,
+      "ms": 535,
+      "headers": {
+        "retry-after": "5",
+        "retry-after-ms": "4809",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "64",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "87eef520-81f4-44df-9125-cd99b0038a49",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in swedencentral have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 30,
+      "status": 429,
+      "ms": 214,
+      "headers": {
+        "retry-after": "6",
+        "retry-after-ms": "5022",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9947",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "65",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "886e828e-2c77-4f38-94e7-1b028d64d249",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in swedencentral have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 31,
+      "status": 429,
+      "ms": 270,
+      "headers": {
+        "retry-after": "5",
+        "retry-after-ms": "4870",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9972",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "64",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "19c5d802-b950-4c4a-95b4-9b7aa77d3962",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in swedencentral have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 32,
+      "status": 429,
+      "ms": 339,
+      "headers": {
+        "retry-after": "5",
+        "retry-after-ms": "4746",
+        "x-ratelimit-abusepenalty-active": "False",
+        "x-ratelimit-key": "chat",
+        "x-ratelimit-limit-requests": "10",
+        "x-ratelimit-limit-tokens": "10000",
+        "x-ratelimit-remaining-requests": "-1",
+        "x-ratelimit-remaining-tokens": "9982",
+        "x-ratelimit-renewalperiod-requests": "60",
+        "x-ratelimit-renewalperiod-tokens": "60",
+        "x-ratelimit-reset-requests": "64",
+        "x-ratelimit-reset-tokens": "0",
+        "apim-request-id": "c9888c46-c81f-477d-af1e-612a90a6bed0",
+        "x-ms-region": "Sweden Central"
+      },
+      "usage": null,
+      "error": {
+        "message": "Your requests to gpt-5.4-mini for chat in swedencentral have exceeded request rate limit.",
+        "type": "too_many_requests",
+        "param": null,
+        "code": "rate_limit_exceeded"
+      }
+    },
+    {
+      "i": 33,
+      "status": 503,
+      "ms": 46,
+      "headers": {
+        "retry-after": "Sat, 19 Dec 2026 01:52:41 GMT"
+      },
+      "text": ""
+    },
+    {
+      "i": 34,
+      "status": 503,
+      "ms": 42,
+      "headers": {
+        "retry-after": "Sat, 19 Dec 2026 01:52:41 GMT"
+      },
+      "text": ""
+    },
+    {
+      "i": 35,
+      "status": 503,
+      "ms": 42,
+      "headers": {
+        "retry-after": "Sat, 19 Dec 2026 01:52:41 GMT"
+      },
+      "text": ""
+    },
+    {
+      "i": 36,
+      "status": 503,
+      "ms": 39,
+      "headers": {
+        "retry-after": "Sat, 19 Dec 2026 01:52:41 GMT"
+      },
+      "text": ""
+    },
+    {
+      "i": 37,
+      "status": 503,
+      "ms": 43,
+      "headers": {
+        "retry-after": "Sat, 19 Dec 2026 01:52:41 GMT"
+      },
+      "text": ""
+    },
+    {
+      "i": 38,
+      "status": 503,
+      "ms": 35,
+      "headers": {
+        "retry-after": "Sat, 19 Dec 2026 01:52:41 GMT"
+      },
+      "text": ""
+    },
+    {
+      "i": 39,
+      "status": 503,
+      "ms": 40,
+      "headers": {
+        "retry-after": "Sat, 19 Dec 2026 01:52:41 GMT"
+      },
+      "text": ""
+    }
+  ]
+}

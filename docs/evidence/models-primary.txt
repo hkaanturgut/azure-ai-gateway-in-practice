@@ -1,0 +1,3 @@
+Name    Gateway       Provider             Kind     Model    Version     State
+------  ------------  -------------------  -------  -------  ----------  ---------
+chat    aigw-demo-kt  aigw-primary-np77bh  Foundry  chat     2026-03-17  Succeeded

@@ -1,0 +1,21 @@
+[
+  {
+    "count": 2000,
+    "counterKey": [
+      "identity"
+    ],
+    "period": "minute",
+    "scope": "workspace",
+    "type": "tokenLimit"
+  },
+  {
+    "amount": 1.0,
+    "counterKey": [
+      "identity"
+    ],
+    "id": "default",
+    "period": "month",
+    "scope": "workspace",
+    "type": "costLimit"
+  }
+]
