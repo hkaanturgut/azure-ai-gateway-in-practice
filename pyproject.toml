@@ -1,0 +1,5 @@
+[project]
+name = "azure-ai-gateway-in-practice"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["openai>=1.60", "httpx>=0.27", "python-dotenv>=1.0"]
