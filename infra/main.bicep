@@ -25,7 +25,7 @@ param adminSshPublicKey string
 param vmLocation string = 'canadacentral'
 
 param vmSize string = 'Standard_D16as_v7'
-param openAiModel object = { name: 'gpt-5.4-mini', version: '2026-03-17', capacityPrimary: 200, capacitySecondary: 100 }
+param openAiModel object = { name: 'gpt-5.4-mini', version: '2026-03-17', capacityPrimary: 780, capacitySecondary: 100 }
 
 var rgName = 'rg-${prefix}-agent-teams'
 var suffix = take(uniqueString(subscription().id, rgName), 5)
