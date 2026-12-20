@@ -1,0 +1,40 @@
+#cloud-config
+# Agensh host: Docker Engine + Compose v2, host tools from Agensh's REPRODUCE.md, Azure CLI, uv.
+# No secrets here: the gateway keys are read from Key Vault at run time with the VM's identity.
+package_update: true
+package_upgrade: true
+packages:
+  - ca-certificates
+  - curl
+  - git
+  - jq
+  - make
+  - gettext-base
+  - util-linux
+  - python3
+  - python3-venv
+  - asciinema
+
+write_files:
+  - path: /etc/docker/daemon.json
+    content: |
+      { "log-driver": "json-file", "log-opts": { "max-size": "50m", "max-file": "3" } }
+
+runcmd:
+  # Docker Engine + Compose v2 from Docker's apt repo
+  - install -m 0755 -d /etc/apt/keyrings
+  - curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+  - chmod a+r /etc/apt/keyrings/docker.asc
+  - echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo $VERSION_CODENAME) stable" > /etc/apt/sources.list.d/docker.list
+  - apt-get update
+  - apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  - systemctl enable --now docker
+  # Azure CLI (Key Vault access with the VM identity)
+  - curl -sL https://aka.ms/InstallAzureCLIDeb | bash
+  # uv for every user
+  - curl -LsSf https://astral.sh/uv/install.sh | env UV_INSTALL_DIR=/usr/local/bin sh
+  # Agensh, pinned to the commit reviewed for this project (v1.5, 2026-12-15)
+  - git clone https://github.com/microsoft/Agensh /opt/agensh
+  - git -C /opt/agensh checkout b1b4a11e67d5dae759240b56c2babbbbf1344f73
+  - chmod -R a+rX /opt/agensh
+  - touch /var/lib/cloud/agensh-host-ready
