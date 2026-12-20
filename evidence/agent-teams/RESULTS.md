@@ -39,3 +39,25 @@ that produced them can decrypt. Fix: alias `chat` routes to East US 2 only; prim
 
 One task, one run each: no variance estimate. Teams split one key's token budget four ways, so this
 compares solo and team at equal token rate, not equal tokens per agent.
+
+## Why team-copilot scored 3.78%
+
+From `agensh/worker_report.py` and `agensh/timeline.py` on the run-2 trajectories (minutes since the first model call):
+
+| | team-codex | team-copilot |
+|---|---|---|
+| first change merged to main | minute 24 (worker3) | minute 41 (worker3) |
+| languages written | Python (+ Java experiments) | Java, Python, Go |
+| agent turns per worker | 7 to 9 | 3 to 4 |
+| gateway calls throttled by the key limit | 57% | 59% |
+
+- The four Copilot workers each rebuilt the whole program on their own, in three languages: worker1 Java
+  (`Ditaa.java`, stopped at minute 35 without pushing), worker2 Python (tried to push straight to `main` at minute 44,
+  still mid-rebase at the deadline), worker3 Python plus an unused Java copy (merged at minute 41),
+  worker4 Go (`main.go`, committed at the deadline, never pushed).
+- Shipped result: worker3's 353-line `ditaa.py` scaffold. `compile.sh` runs only the Python; the 347-line
+  `DitaaApp.java` in the same commit is dead code.
+- Copilot CLI ran few, long turns (3 to 4 per worker against 7 to 9 for Codex), so board claims and wake-ups
+  between turns had little chance to redirect work. The Codex team merged a working Python rebuild 17 minutes earlier; its
+  worker4 PR was still open at the deadline, so each team shipped one worker's code.
+- Both teams hit the shared key limit about equally, so throttling does not explain the gap.
