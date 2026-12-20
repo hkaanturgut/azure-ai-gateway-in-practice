@@ -16,7 +16,7 @@ set -a; source "$ROOT/.env"; set +a
 SUB=(--subscription "$AZURE_SUBSCRIPTION_ID")
 GW=(--gateway-name "$GATEWAY_NAME" --resource-group "$RESOURCE_GROUP" "${SUB[@]}")
 SECRETS="$ROOT/.secrets"
-EVIDENCE="$ROOT/docs/evidence"
+EVIDENCE="$ROOT/evidence"
 mkdir -p "$SECRETS" "$EVIDENCE"
 chmod 700 "$SECRETS"
 

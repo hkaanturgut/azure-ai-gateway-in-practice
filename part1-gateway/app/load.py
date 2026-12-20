@@ -4,7 +4,7 @@ Used for two demos:
   - token / cost limit:  uv run app/load.py --n 40 --label limit
   - failover:            uv run app/load.py --n 20 --label failover   (disable the primary first)
 
-Writes docs/evidence/load-<label>.json with status codes, latency, tokens and the
+Writes evidence/load-<label>.json with status codes, latency, tokens and the
 rate-limit / retry headers the gateway returned. Never writes the key.
 """
 import argparse
@@ -71,7 +71,7 @@ async def main() -> None:
     summary = Counter(str(r["status"]) for r in results)
     total = sum((r.get("usage") or {}).get("total_tokens", 0) for r in results)
     print(f"\nstatus codes: {dict(summary)}   tokens served: {total}")
-    out = ROOT / "docs" / "evidence" / f"load-{a.label}.json"
+    out = ROOT / "evidence" / f"load-{a.label}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"args": vars(a), "summary": summary, "tokens": total,
                                "results": results}, indent=2, default=str))
