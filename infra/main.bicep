@@ -21,10 +21,10 @@ param ownerObjectId string
 @description('SSH public key for the break-glass local admin. Normal login is Entra ID.')
 param adminSshPublicKey string
 
-@description('Region for the VM and its network. East US 2 had no D16 capacity for this subscription (2026-12-20).')
+@description('Region for the VM and its network. East US 2 and v5/v6 sizes were capacity-restricted for this subscription (2026-12-20); v7 sizes are open.')
 param vmLocation string = 'canadacentral'
 
-param vmSize string = 'Standard_D16as_v5'
+param vmSize string = 'Standard_D16as_v7'
 param openAiModel object = { name: 'gpt-5.4-mini', version: '2026-03-17', capacityPrimary: 200, capacitySecondary: 100 }
 
 var rgName = 'rg-${prefix}-agent-teams'

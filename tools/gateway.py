@@ -5,9 +5,8 @@
 
 What it does, in order:
   1. Imports both Foundry accounts as model providers (grants the gateway identity Foundry User).
-  2. Aliases: `chat`   -> gpt-mini primary (p0), gpt-mini secondary (p1)
-              `claude` -> claude primary
-  3. One runtime key per experiment run (solo, team-openai, team-claude). The key values go
+  2. Alias `chat` -> gpt-mini primary (p0), gpt-mini secondary (p1)
+  3. One runtime key per experiment run (solo, team-codex, team-copilot). The key values go
      straight to Key Vault as `gw-key-<run>`; this script never prints them.
   4. Gateway-wide token and cost limits. The counter key is `identity`, so every run key has its
      own bucket: one run can't spend another run's budget.
@@ -29,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SUB = os.environ.get("AZURE_SUBSCRIPTION_ID", "fc4b39c5-adad-4de0-a91a-06dd08aa2e8f")
 DEPLOYMENT = "agent-teams"
-RUNS = ["solo", "team-openai", "team-claude"]
+RUNS = ["solo", "team-codex", "team-copilot"]
 TOKEN_LIMIT_PER_MIN = int(os.environ.get("TOKEN_LIMIT_PER_MIN", "400000"))
 COST_LIMIT_PER_MONTH = float(os.environ.get("COST_LIMIT_PER_MONTH", "10"))
 
@@ -81,9 +80,7 @@ def main() -> None:
     az("aigateway", "model-alias", "set", *G, "--name", "chat", "--routing-name", "chat",
        "--backend-model", f"resource-id={primary}/models/gpt-mini", "priority=0", "weight=100",
        "--backend-model", f"resource-id={secondary}/models/gpt-mini", "priority=1", "weight=100")
-    az("aigateway", "model-alias", "set", *G, "--name", "claude", "--routing-name", "claude",
-       "--backend-model", f"resource-id={primary}/models/claude", "priority=0", "weight=100")
-    print("  chat -> gpt-mini (eastus2 p0, swedencentral p1); claude -> claude (eastus2)")
+    print("  chat -> gpt-mini (eastus2 p0, swedencentral p1)")
 
     step("Runtime keys -> Key Vault")
     for run in RUNS:

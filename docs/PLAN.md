@@ -41,9 +41,10 @@ the team as Docker Compose services on internal networks. That rules out the opt
 
 VM design:
 
-- `Standard_D16s_v5` (16 vCPU, 64 GB) for both runs at the same time (quota 20 cores, OK).
-  ~$0.77/h; stopped (deallocated) when idle.
-- **No public IP.** Outbound through a NAT gateway (image pulls, gateway calls).
+- `Standard_D16as_v7` (16 vCPU, 64 GB) in **Canada Central** (East US 2 had no D16 capacity for
+  this subscription on 2026-12-20). ~$0.77/h; deallocated when idle.
+- Public IP with **SSH open to the owner's IP only**, Entra ID login (`az ssh vm`). The UIs are
+  reached through SSH port forwards (`tools/tunnel.py`).
   Admin access through **Azure Bastion Developer** (free, SSH from the portal, no tunnels).
   Gitea / Mattermost activity is captured through their APIs and the terminal instead of the UIs.
 - Entra ID login on the VM (`AADSSHLoginForLinux`), no passwords.
@@ -137,19 +138,18 @@ capped by the gateway at $20. Everything is in the Visual Studio subscription.
 | Model | `gpt-5.4-mini` |
 | Bastion | Developer SKU |
 | Old demo (`rg-aigw-demo`) | Decommissioned 2026-12-19; rebuilt inside the AVM template |
-| Agent backend | Codex (solo + team-openai) and Claude Code (team-claude). team-claude runs after the other two (VM cores); own key and $10 cap |
+| Agent backend | Codex and GitHub Copilot CLI, all on gpt-5.4-mini. Claude dropped: Claude in Foundry isn't available on credit-only subscriptions, and Claude Code can't talk to GPT models (the gateway doesn't translate Messages ↔ OpenAI) |
 
-### One provider or several?
+### Run lineup
 
-Within one Agensh run, every worker uses the same harness (it's baked into the worker image)
-and one upstream. Several providers at once means several runs side by side, each with its own
-harness, gateway key and budget:
+| Run | Backend | Agents | Model | Gateway key / cap |
+|---|---|---|---|---|
+| solo | Codex | 1 | gpt-5.4-mini via `chat` | `solo`, $10/month |
+| team-codex | Codex | 4 | same | `team-codex`, $10/month |
+| team-copilot | Copilot CLI | 4 | same | `team-copilot`, $10/month |
 
-| Run | Harness | Model (Foundry) | Gateway route |
-|---|---|---|---|
-| solo | Codex | gpt-5.4-mini | `/v1/responses` |
-| team-openai | Codex ×4 | gpt-5.4-mini | `/v1/responses` |
-| team-claude | Claude Code ×4 | claude-sonnet-5 (quota 80K TPM) | `/v1/messages` |
+One Agensh run = one backend (baked into the worker image) and one upstream; backends are mixed by
+running several stacks side by side.
 
 ## 10. Recording (driven from the owner's Mac)
 

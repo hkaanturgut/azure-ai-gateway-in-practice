@@ -26,9 +26,10 @@ runcmd:
   - curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
   - chmod a+r /etc/apt/keyrings/docker.asc
   - echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo $VERSION_CODENAME) stable" > /etc/apt/sources.list.d/docker.list
-  - apt-get update
-  - apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  - apt-get -o DPkg::Lock::Timeout=900 update
+  - apt-get -o DPkg::Lock::Timeout=900 install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
   - systemctl enable --now docker
+  - usermod -aG docker azureuser
   # Azure CLI (Key Vault access with the VM identity)
   - curl -sL https://aka.ms/InstallAzureCLIDeb | bash
   # uv for every user
@@ -36,5 +37,5 @@ runcmd:
   # Agensh, pinned to the commit reviewed for this project (v1.5, 2026-12-15)
   - git clone https://github.com/microsoft/Agensh /opt/agensh
   - git -C /opt/agensh checkout b1b4a11e67d5dae759240b56c2babbbbf1344f73
-  - chmod -R a+rX /opt/agensh
+  - chown -R azureuser:azureuser /opt/agensh
   - touch /var/lib/cloud/agensh-host-ready
