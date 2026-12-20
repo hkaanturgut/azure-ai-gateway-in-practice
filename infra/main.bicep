@@ -21,9 +21,11 @@ param ownerObjectId string
 @description('SSH public key for the break-glass local admin. Normal login is Entra ID.')
 param adminSshPublicKey string
 
-param vmSize string = 'Standard_D16s_v5'
+@description('Region for the VM and its network. East US 2 had no D16 capacity for this subscription (2026-12-20).')
+param vmLocation string = 'canadacentral'
+
+param vmSize string = 'Standard_D16as_v5'
 param openAiModel object = { name: 'gpt-5.4-mini', version: '2026-03-17', capacityPrimary: 200, capacitySecondary: 100 }
-param claudeModel object = { name: 'claude-sonnet-5', version: '2', capacity: 50 }
 
 var rgName = 'rg-${prefix}-agent-teams'
 var suffix = take(uniqueString(subscription().id, rgName), 5)
@@ -40,7 +42,7 @@ resource rg 'Microsoft.Resources/resourceGroups@2024-03-01' = {
 module vmIdentity 'br/public:avm/res/managed-identity/user-assigned-identity:0.6.0' = {
   scope: rg
   name: 'vm-identity'
-  params: { name: 'id-${prefix}-vm', location: location, tags: tags }
+  params: { name: 'id-${prefix}-vm-${vmLocation}', location: vmLocation, tags: tags }
 }
 
 module kv 'br/public:avm/res/key-vault/vault:0.15.0' = {
@@ -96,11 +98,6 @@ module foundryPrimary 'br/public:avm/res/cognitive-services/account:0.19.3' = {
         model: { format: 'OpenAI', name: openAiModel.name, version: openAiModel.version }
         sku: { name: 'GlobalStandard', capacity: openAiModel.capacityPrimary }
       }
-      {
-        name: 'claude'
-        model: { format: 'Anthropic', name: claudeModel.name, version: claudeModel.version }
-        sku: { name: 'GlobalStandard', capacity: claudeModel.capacity }
-      }
     ]
   }
 }
@@ -141,8 +138,8 @@ module nsg 'br/public:avm/res/network/network-security-group:0.5.4' = {
   scope: rg
   name: 'nsg-agents'
   params: {
-    name: 'nsg-${prefix}-agents'
-    location: location
+    name: 'nsg-${prefix}-agents-${vmLocation}'
+    location: vmLocation
     tags: tags
     securityRules: [
       {
@@ -166,8 +163,8 @@ module vnet 'br/public:avm/res/network/virtual-network:0.11.0' = {
   scope: rg
   name: 'vnet'
   params: {
-    name: 'vnet-${prefix}'
-    location: location
+    name: 'vnet-${prefix}-${vmLocation}'
+    location: vmLocation
     tags: tags
     addressPrefixes: [ '10.40.0.0/16' ]
     subnets: [
@@ -181,8 +178,8 @@ module bastion 'br/public:avm/res/network/bastion-host:0.8.2' = {
   scope: rg
   name: 'bastion'
   params: {
-    name: 'bas-${prefix}'
-    location: location
+    name: 'bas-${prefix}-${vmLocation}'
+    location: vmLocation
     tags: tags
     skuName: 'Developer'
     virtualNetworkResourceId: vnet.outputs.resourceId
@@ -194,7 +191,7 @@ module vm 'br/public:avm/res/compute/virtual-machine:0.23.0' = {
   name: 'vm-agents'
   params: {
     name: 'vm-${prefix}-agents'
-    location: location
+    location: vmLocation
     tags: tags
     availabilityZone: -1
     vmSize: vmSize
