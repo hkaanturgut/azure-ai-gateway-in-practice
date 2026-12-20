@@ -78,9 +78,11 @@ def main() -> None:
 
     step("Aliases")
     az("aigateway", "model-alias", "set", *G, "--name", "chat", "--routing-name", "chat",
-       "--backend-model", f"resource-id={primary}/models/gpt-mini", "priority=0", "weight=100",
-       "--backend-model", f"resource-id={secondary}/models/gpt-mini", "priority=1", "weight=100")
-    print("  chat -> gpt-mini (eastus2 p0, swedencentral p1)")
+       "--backend-model", f"resource-id={primary}/models/gpt-mini", "priority=0", "weight=100")
+    # One backend only: Codex/Copilot replay encrypted reasoning items that only the
+    # Foundry account which produced them can decrypt. A failover mid-session returns
+    # 400 invalid_encrypted_content (seen live 2026-12-20). Secondary stays imported.
+    print("  chat -> gpt-mini (eastus2 only; secondary imported, not routed)")
 
     step("Runtime keys -> Key Vault")
     for run in RUNS:

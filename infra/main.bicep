@@ -231,3 +231,10 @@ output keyVaultName string = kv.outputs.name
 output appInsightsConnectionString string = appi.outputs.connectionString
 output vmName string = vm.outputs.name
 output vmIdentityClientId string = vmIdentity.outputs.clientId
+
+// Dashboard: VM identity reads gateway telemetry
+module lawReader 'modules/law-reader.bicep' = {
+  scope: rg
+  name: 'law-reader'
+  params: { workspaceName: law.outputs.name, principalId: vmIdentity.outputs.principalId }
+}
