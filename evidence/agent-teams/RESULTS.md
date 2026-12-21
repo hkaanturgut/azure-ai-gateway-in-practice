@@ -39,6 +39,10 @@ that produced them can decrypt. Fix: alias `chat` routes to East US 2 only; prim
 
 One task, one run each: no variance estimate. Teams split one key's token budget four ways, so this
 compares solo and team at equal token rate, not equal tokens per agent.
+Languages differed (solo Java, team-codex Python), so the solo vs team gap mixes team size with language.
+Agent-minutes between a refused model call (429 or 503) and that agent's next answered one, from `run2-timeline.json` with
+`refused_seconds` in `agensh/sweep.py`: solo 1.4 of 45, team-codex 78.6 of 180, team-copilot 35.0 of 180.
+The next round fixes the language and raises the limit: [docs/TEAM-SIZE-PLAN.md](../../docs/TEAM-SIZE-PLAN.md).
 
 ## Why team-copilot scored 3.78%
 

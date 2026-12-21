@@ -62,7 +62,15 @@ What it took to get there:
   [`agensh/gate.py`](agensh/gate.py).
 - **The cost limit never metered gpt-5.4-mini** (`$0` after ~39M input tokens).
 
-One task and one run each: a direction, not a statistic.
+One task and one run each: a direction, not a statistic. The solo agent wrote Java and the Codex team wrote Python, so
+the 3-point gap can't be credited to team size alone.
+
+## Next: how many agents are worth it?
+
+A new round runs the same task with **1, 2, 4 and 8 Codex agents**, all in Java, one after another, with a higher token limit
+that is the same for all. It compares the score, the score every 15 minutes, the cost per passed test and the time lost to
+throttling and merges. **The tooling is ready; the round hasn't run yet.** Plan, estimates and commands:
+[docs/TEAM-SIZE-PLAN.md](docs/TEAM-SIZE-PLAN.md).
 
 ## Layout
 
@@ -73,6 +81,8 @@ One task and one run each: a direction, not a statistic.
 | `tools/tunnel.py` | SSH port forwards to the dashboard, Gitea and Mattermost |
 | `tools/make_video.py` | Renders the video from the run logs (cards + replay), no screen capture |
 | `agensh/` | VM setup, worker images, run launcher, dashboard, hardening (`harden.py`, `watchdog.sh`, `gate.py`), analysis (`compare.py`, `timeline.py`, `worker_report.py`, `jarwatch.py`) |
+| `agensh/round.sh` | The team-size round: `loadtest.py`, then `sweep.py` (record, export, report) and `score-round.sh` |
+| `tests/` | Local checks for that tooling, no Azure needed: `python3 -m unittest discover tests` |
 | `evidence/agent-teams/` | Results, eval files, run timeline, dashboard snapshots |
 | `part1-gateway/` | Part 1: scripts, demo app, findings, evidence |
 | `tools/make_diagrams.py` | Draws the architecture diagrams in `docs/diagrams/` |

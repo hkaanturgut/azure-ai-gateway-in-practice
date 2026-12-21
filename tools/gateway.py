@@ -6,8 +6,8 @@
 What it does, in order:
   1. Imports both Foundry accounts as model providers (grants the gateway identity Foundry User).
   2. Alias `chat` -> gpt-mini primary (p0), gpt-mini secondary (p1)
-  3. One runtime key per experiment run (solo, team-codex, team-copilot). The key values go
-     straight to Key Vault as `gw-key-<run>`; this script never prints them.
+  3. One runtime key per experiment run (solo, team-codex, team-copilot, codex-1/2/4/8). The key
+     values go straight to Key Vault as `gw-key-<run>`; this script never prints them.
   4. Gateway-wide token and cost limits. The counter key is `identity`, so every run key has its
      own bucket: one run can't spend another run's budget.
   5. Application Insights telemetry exporter.
@@ -28,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SUB = os.environ.get("AZURE_SUBSCRIPTION_ID", "fc4b39c5-adad-4de0-a91a-06dd08aa2e8f")
 DEPLOYMENT = "agent-teams"
-RUNS = ["solo", "team-codex", "team-copilot"]
+RUNS = ["solo", "team-codex", "team-copilot", "codex-1", "codex-2", "codex-4", "codex-8"]
 TOKEN_LIMIT_PER_MIN = int(os.environ.get("TOKEN_LIMIT_PER_MIN", "400000"))
 COST_LIMIT_PER_MONTH = float(os.environ.get("COST_LIMIT_PER_MONTH", "10"))
 

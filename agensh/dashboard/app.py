@@ -2,12 +2,15 @@
 # requires-python = ">=3.11"
 # dependencies = ["fastapi>=0.115", "uvicorn>=0.32", "azure-identity>=1.19", "httpx>=0.27"]
 # ///
-"""Live dashboard for the three Agensh runs behind Azure AI Gateway.
+"""Live dashboard for the Agensh runs behind Azure AI Gateway.
 
 Runs on the VM, bound to 127.0.0.1:8080 (reach it through tools/tunnel.py):
 
     WS_CUSTOMER_ID=<log analytics workspace id> AZURE_CLIENT_ID=<vm identity client id> \
       uv run agensh/dashboard/app.py
+
+DASH_ROUND=size shows the team-size round (Codex with 1, 2, 4 and 8 agents) instead of the first three runs;
+DASH_SINCE sets where the gateway counts start and DASH_LIMIT the per-key limit in the page text.
 
 Data, all read-only:
   * Agensh   tasks/programbench/scripts/team_status.py <profile> --json   (every 10 s per run)
@@ -40,6 +43,10 @@ RUNS = {
     "team-codex": {"label": "Team · Codex ×4", "profile": "pbench-single-node-ditaa-team-codex"},
     "team-copilot": {"label": "Team · Copilot ×4", "profile": "pbench-single-node-ditaa-team-copilot"},
 }
+if os.environ.get("DASH_ROUND") == "size":
+    RUNS = {f"codex-{n}": {"label": f"Codex ×{n}", "profile": f"pbench-single-node-ditaa-codex-{n}"}
+            for n in (1, 2, 4, 8)}
+LIMIT = os.environ.get("DASH_LIMIT", "400K tokens/min, $10/month")
 WS = os.environ.get("WS_CUSTOMER_ID", "")
 state: dict = {"runs": {}, "gateway": {}, "regions": {}, "cost": {}, "feeds": {}, "updated": {}}
 cred = ManagedIdentityCredential(client_id=os.environ.get("AZURE_CLIENT_ID"))
@@ -219,7 +226,7 @@ PAGE = """<!doctype html><html><head><meta charset="utf-8"><title>Agent teams ·
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#e8edf8;font:15px/1.4 Inter,system-ui,sans-serif}
 header{display:flex;justify-content:space-between;align-items:center;padding:16px 28px;border-bottom:1px solid var(--line)}
 h1{font-size:20px;margin:0}h1 span{color:var(--acc)}.sub{color:var(--mute);font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:16px 28px}
+.grid{display:grid;grid-template-columns:repeat(__COLS__,1fr);gap:16px;padding:16px 28px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
 .card h2{font-size:16px;margin:0 0 4px}.big{font-size:30px;font-weight:700}
 .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.kpi{background:#0f1528;border-radius:8px;padding:8px}
@@ -227,13 +234,13 @@ h1{font-size:20px;margin:0}h1 span{color:var(--acc)}.sub{color:var(--mute);font-
 table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;border-bottom:1px solid var(--line);text-align:left}
 th{color:var(--mute);font-weight:500}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
 .ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}.bg-ok{background:var(--ok)}.bg-warn{background:var(--warn)}.bg-bad{background:var(--bad)}.bg-mute{background:var(--mute)}
-.wide{grid-column:span 3}h3{font-size:13px;color:var(--mute);margin:14px 0 6px;font-weight:600}.msg{font-size:13px;padding:6px 0;border-bottom:1px solid var(--line)}.flow{font:13px ui-monospace,Menlo,monospace;color:var(--mute);white-space:pre}
+.wide{grid-column:1/-1}h3{font-size:13px;color:var(--mute);margin:14px 0 6px;font-weight:600}.msg{font-size:13px;padding:6px 0;border-bottom:1px solid var(--line)}.flow{font:13px ui-monospace,Menlo,monospace;color:var(--mute);white-space:pre}
 </style></head><body>
 <header><div><h1>Agent teams on Azure · <span>live</span></h1>
 <div class="sub">Agensh on ProgramBench (ditaa) · gpt-5.4-mini in Foundry · every call through Azure AI Gateway</div></div>
 <div class="sub" id="clock"></div></header>
 <div class="grid" id="runs"></div>
-<div class="grid"><div class="card wide"><h2>Azure AI Gateway</h2><div class="sub">alias <b>chat</b> → East US 2 only (failover off: reasoning items are region-bound) · per-key limits 400K tokens/min, $10/month</div>
+<div class="grid"><div class="card wide"><h2>Azure AI Gateway</h2><div class="sub">alias <b>chat</b> → East US 2 only (failover off: reasoning items are region-bound) · per-key limits __LIMIT__</div>
 <div class="grid" style="padding:12px 0 0;grid-template-columns:2fr 1fr"><table id="gw"></table><table id="regions"></table></div></div></div>
 <script>
 const fmt=n=>n==null?'–':n>=1e6?(n/1e6).toFixed(2)+'M':n>=1e3?(n/1e3).toFixed(1)+'k':String(n);
@@ -266,7 +273,7 @@ async function tick(){
   Object.values(s.regions||{}).map(x=>`<tr><td>${x.region}</td><td>${fmt(x.calls)}</td><td class="warn">${fmt(x.throttled)}</td></tr>`).join('');
 }
 tick();setInterval(tick,5000);
-</script></body></html>"""
+</script></body></html>""".replace("__LIMIT__", LIMIT).replace("__COLS__", str(min(len(RUNS), 4)))
 
 if __name__ == "__main__":
     uvicorn.run(app, host="127.0.0.1", port=8080, log_level="warning")
