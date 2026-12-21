@@ -30,7 +30,7 @@ The Copilot result from run 2 stands as a separate finding.
 
 | # | Step | Estimate (USD) | Status |
 |---|---|---|---|
-| 1 | Stop the VM until the round starts | saves about $19/day | done (the VM stops itself after a round) |
+| 1 | Stop the VM until the round starts | saves about $19/day | done (stopped again after the round) |
 | 2 | 10-minute load test: how many tokens per minute the model really serves | a few dollars | done |
 | 3 | One round: 1, 2, 4 and 8 agents, all Codex, all Java, same prompt, 45 min each | about $35, 4 to 6 h | done: $15 of tokens, 6.5 h with scoring |
 | 4 | Compare score, score over time, cost per passed test and throttling | $0 | done |
