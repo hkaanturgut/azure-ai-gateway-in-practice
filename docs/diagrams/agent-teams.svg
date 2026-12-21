@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="940" viewBox="0 0 1200 940" role="img" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><title>Agent teams behind Azure AI Gateway</title><desc>Agensh runs coding agents on an Azure VM. Every model call goes through an egress proxy and Azure AI Gateway to gpt-5.4-mini in Foundry; telemetry returns to a dashboard.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5878"/></marker></defs>
+<rect width="1200" height="940" rx="16" fill="#ffffff"/>
+<text x="28" y="48" font-size="27" fill="#14213d" text-anchor="start" font-weight="700">Agent teams behind Azure AI Gateway</text>
+<rect x="24" y="80" width="580" height="530" rx="12" fill="#f7f9fc" stroke="#c3cde0" stroke-width="2"/>
+<svg x="42" y="96" width="46" height="46" viewBox="0 0 18 18" ><defs><linearGradient id="i1-f34d9569-2bd0-4002-8f16-3d01d8106cb5" x1="8.88" y1="12.21" x2="8.88" y2="0.21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.82" stop-color="#5ea0ef" /></linearGradient><linearGradient id="i1-bdb45a0b-eb58-4970-a60a-fb2ce314f866" x1="8.88" y1="16.84" x2="8.88" y2="12.21" gradientUnits="userSpaceOnUse"><stop offset="0.15" stop-color="#ccc" /><stop offset="1" stop-color="#707070" /></linearGradient></defs><rect x="-0.12" y="0.21" width="18" height="12" rx="0.6" fill="url(#i1-f34d9569-2bd0-4002-8f16-3d01d8106cb5)" /><polygon points="11.88 4.46 11.88 7.95 8.88 9.71 8.88 6.21 11.88 4.46" fill="#50e6ff" /><polygon points="11.88 4.46 8.88 6.22 5.88 4.46 8.88 2.71 11.88 4.46" fill="#c3f1ff" /><polygon points="8.88 6.22 8.88 9.71 5.88 7.95 5.88 4.46 8.88 6.22" fill="#9cebff" /><polygon points="5.88 7.95 8.88 6.21 8.88 9.71 5.88 7.95" fill="#c3f1ff" /><polygon points="11.88 7.95 8.88 6.21 8.88 9.71 11.88 7.95" fill="#9cebff" /><path d="M12.49,15.84c-1.78-.28-1.85-1.56-1.85-3.63H7.11c0,2.07-.06,3.35-1.84,3.63a1,1,0,0,0-.89,1h9A1,1,0,0,0,12.49,15.84Z" fill="url(#i1-bdb45a0b-eb58-4970-a60a-fb2ce314f866)" /></svg>
+<text x="102" y="115" font-size="19" fill="#14213d" text-anchor="start" font-weight="700">Azure VM</text>
+<text x="102" y="138" font-size="16" fill="#4a5878" text-anchor="start">Canada Central · Agensh 1.5</text>
+<svg x="376" y="102" width="32" height="32" viewBox="0 0 24 24" fill="#E95420"><path d="M17.61.455a3.41 3.41 0 0 0-3.41 3.41 3.41 3.41 0 0 0 3.41 3.41 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41zM12.92.8C8.923.777 5.137 2.941 3.148 6.451a4.5 4.5 0 0 1 .26-.007 4.92 4.92 0 0 1 2.585.737A8.316 8.316 0 0 1 12.688 3.6 4.944 4.944 0 0 1 13.723.834 11.008 11.008 0 0 0 12.92.8zm9.226 4.994a4.915 4.915 0 0 1-1.918 2.246 8.36 8.36 0 0 1-.273 8.303 4.89 4.89 0 0 1 1.632 2.54 11.156 11.156 0 0 0 .559-13.089zM3.41 7.932A3.41 3.41 0 0 0 0 11.342a3.41 3.41 0 0 0 3.41 3.409 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41zm2.027 7.866a4.908 4.908 0 0 1-2.915.358 11.1 11.1 0 0 0 7.991 6.698 11.234 11.234 0 0 0 2.422.249 4.879 4.879 0 0 1-.999-2.85 8.484 8.484 0 0 1-.836-.136 8.304 8.304 0 0 1-5.663-4.32zm11.405.928a3.41 3.41 0 0 0-3.41 3.41 3.41 3.41 0 0 0 3.41 3.41 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41z"/></svg>
+<text x="414" y="125" font-size="16" fill="#4a5878" text-anchor="start">Ubuntu</text>
+<svg x="490" y="102" width="32" height="32" viewBox="0 0 24 24" fill="#6172FF"><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></svg>
+<text x="530" y="125" font-size="16" fill="#4a5878" text-anchor="start">Docker</text>
+<rect x="44" y="166" width="370" height="132" rx="12" fill="#ffffff" stroke="#18794e" stroke-width="2"/>
+<text x="58" y="190" font-size="16" fill="#18794e" text-anchor="start" font-weight="700">Team workspace, one per run</text>
+<svg x="89.0" y="200" width="42" height="42" viewBox="0 0 640 640" >
+<g>
+	<path id="i4-teabag" style="fill:#FFFFFF" d="M395.9,484.2l-126.9-61c-12.5-6-17.9-21.2-11.8-33.8l61-126.9c6-12.5,21.2-17.9,33.8-11.8
+		c17.2,8.3,27.1,13,27.1,13l-0.1-109.2l16.7-0.1l0.1,117.1c0,0,57.4,24.2,83.1,40.1c3.7,2.3,10.2,6.8,12.9,14.4
+		c2.1,6.1,2,13.1-1,19.3l-61,126.9C423.6,484.9,408.4,490.3,395.9,484.2z"/>
+	<g>
+		<g>
+			<path style="fill:#609926" d="M622.7,149.8c-4.1-4.1-9.6-4-9.6-4s-117.2,6.6-177.9,8c-13.3,0.3-26.5,0.6-39.6,0.7c0,39.1,0,78.2,0,117.2
+				c-5.5-2.6-11.1-5.3-16.6-7.9c0-36.4-0.1-109.2-0.1-109.2c-29,0.4-89.2-2.2-89.2-2.2s-141.4-7.1-156.8-8.5
+				c-9.8-0.6-22.5-2.1-39,1.5c-8.7,1.8-33.5,7.4-53.8,26.9C-4.9,212.4,6.6,276.2,8,285.8c1.7,11.7,6.9,44.2,31.7,72.5
+				c45.8,56.1,144.4,54.8,144.4,54.8s12.1,28.9,30.6,55.5c25,33.1,50.7,58.9,75.7,62c63,0,188.9-0.1,188.9-0.1s12,0.1,28.3-10.3
+				c14-8.5,26.5-23.4,26.5-23.4s12.9-13.8,30.9-45.3c5.5-9.7,10.1-19.1,14.1-28c0,0,55.2-117.1,55.2-231.1
+				C633.2,157.9,624.7,151.8,622.7,149.8z M125.6,353.9c-25.9-8.5-36.9-18.7-36.9-18.7S69.6,321.8,60,295.4
+				c-16.5-44.2-1.4-71.2-1.4-71.2s8.4-22.5,38.5-30c13.8-3.7,31-3.1,31-3.1s7.1,59.4,15.7,94.2c7.2,29.2,24.8,77.7,24.8,77.7
+				S142.5,359.9,125.6,353.9z M425.9,461.5c0,0-6.1,14.5-19.6,15.4c-5.8,0.4-10.3-1.2-10.3-1.2s-0.3-0.1-5.3-2.1l-112.9-55
+				c0,0-10.9-5.7-12.8-15.6c-2.2-8.1,2.7-18.1,2.7-18.1L322,273c0,0,4.8-9.7,12.2-13c0.6-0.3,2.3-1,4.5-1.5c8.1-2.1,18,2.8,18,2.8
+				l110.7,53.7c0,0,12.6,5.7,15.3,16.2c1.9,7.4-0.5,14-1.8,17.2C474.6,363.8,425.9,461.5,425.9,461.5z"/>
+			<path style="fill:#609926" d="M326.8,380.1c-8.2,0.1-15.4,5.8-17.3,13.8c-1.9,8,2,16.3,9.1,20c7.7,4,17.5,1.8,22.7-5.4
+				c5.1-7.1,4.3-16.9-1.8-23.1l24-49.1c1.5,0.1,3.7,0.2,6.2-0.5c4.1-0.9,7.1-3.6,7.1-3.6c4.2,1.8,8.6,3.8,13.2,6.1
+				c4.8,2.4,9.3,4.9,13.4,7.3c0.9,0.5,1.8,1.1,2.8,1.9c1.6,1.3,3.4,3.1,4.7,5.5c1.9,5.5-1.9,14.9-1.9,14.9
+				c-2.3,7.6-18.4,40.6-18.4,40.6c-8.1-0.2-15.3,5-17.7,12.5c-2.6,8.1,1.1,17.3,8.9,21.3c7.8,4,17.4,1.7,22.5-5.3
+				c5-6.8,4.6-16.3-1.1-22.6c1.9-3.7,3.7-7.4,5.6-11.3c5-10.4,13.5-30.4,13.5-30.4c0.9-1.7,5.7-10.3,2.7-21.3
+				c-2.5-11.4-12.6-16.7-12.6-16.7c-12.2-7.9-29.2-15.2-29.2-15.2s0-4.1-1.1-7.1c-1.1-3.1-2.8-5.1-3.9-6.3c4.7-9.7,9.4-19.3,14.1-29
+				c-4.1-2-8.1-4-12.2-6.1c-4.8,9.8-9.7,19.7-14.5,29.5c-6.7-0.1-12.9,3.5-16.1,9.4c-3.4,6.3-2.7,14.1,1.9,19.8
+				C343.2,346.5,335,363.3,326.8,380.1z"/>
+		</g>
+	</g>
+</g>
+</svg>
+<text x="110.0" y="265" font-size="18" fill="#14213d" text-anchor="middle" font-weight="700">Gitea</text>
+<text x="110.0" y="286" font-size="16" fill="#4a5878" text-anchor="middle">pull requests</text>
+<svg x="209.0" y="200" width="42" height="42" viewBox="0 0 24 24" fill="#0058CC"><path d="M12.081 0C7.048-.034 2.339 3.125.637 8.153c-2.125 6.276 1.24 13.086 7.516 15.21 6.276 2.125 13.086-1.24 15.21-7.516 1.727-5.1-.172-10.552-4.311-13.557l.126 2.547c2.065 2.282 2.88 5.512 1.852 8.549-1.534 4.532-6.594 6.915-11.3 5.321-4.708-1.593-7.28-6.559-5.745-11.092 1.031-3.046 3.655-5.121 6.694-5.67l1.642-1.94A4.87 4.87 0 0 0 12.08 0zm3.528 1.094a.284.284 0 0 0-.123.024l-.004.001a.33.33 0 0 0-.109.071c-.145.142-.657.828-.657.828L13.6 3.4l-1.3 1.585-2.232 2.776s-1.024 1.278-.798 2.851c.226 1.574 1.396 2.34 2.304 2.648.907.307 2.302.408 3.438-.704 1.135-1.112 1.098-2.75 1.098-2.75l-.087-3.56-.07-2.05-.047-1.775s.01-.856-.02-1.057a.33.33 0 0 0-.035-.107l-.006-.012-.007-.011a.277.277 0 0 0-.229-.14z"/></svg>
+<text x="230.0" y="265" font-size="18" fill="#14213d" text-anchor="middle" font-weight="700">Mattermost</text>
+<text x="230.0" y="286" font-size="16" fill="#4a5878" text-anchor="middle">chat</text>
+<svg x="329.0" y="200" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#6b3fc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M8 7v7" />
+  <path d="M12 7v4" />
+  <path d="M16 7v9" />
+</svg>
+<text x="350.0" y="265" font-size="18" fill="#14213d" text-anchor="middle" font-weight="700">Board</text>
+<text x="350.0" y="286" font-size="16" fill="#4a5878" text-anchor="middle">claims, facts</text>
+<path d="M229 302V342" fill="none" stroke="#4a5878" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="44" y="346" width="370" height="132" rx="12" fill="#ffffff" stroke="#6b3fc4" stroke-width="2"/>
+<text x="58" y="370" font-size="16" fill="#6b3fc4" text-anchor="start" font-weight="700">Agent containers, 3 runs</text>
+<svg x="89.0" y="380" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#6b3fc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 19h8" />
+  <path d="m4 17 6-6-6-6" />
+</svg>
+<text x="110.0" y="445" font-size="18" fill="#14213d" text-anchor="middle" font-weight="700">Solo</text>
+<text x="110.0" y="466" font-size="16" fill="#4a5878" text-anchor="middle">Codex ×1</text>
+<svg x="209.0" y="380" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#6b3fc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 19h8" />
+  <path d="m4 17 6-6-6-6" />
+</svg>
+<text x="230.0" y="445" font-size="18" fill="#14213d" text-anchor="middle" font-weight="700">Team</text>
+<text x="230.0" y="466" font-size="16" fill="#4a5878" text-anchor="middle">Codex ×4</text>
+<svg x="329.0" y="380" width="42" height="42" viewBox="0 0 48 48" fill="#000000"><path d="M47.801 34.003c-1.72 2.988-11.706 10.037-23.82 10.037S1.881 36.991.161 34.003a1.309 1.309 0 0 1-.161-.57v-5.615c.012-.17.047-.338.11-.498.744-1.867 2.692-4.58 5.206-5.308.333-.855.826-2.106 1.287-3.029a20.112 20.112 0 0 1-.104-2.171c0-2.659.563-4.992 2.262-6.729.793-.811 1.777-1.433 2.945-1.901C14.502 5.911 18.483 4 23.938 4c5.455 0 9.523 1.911 12.319 4.182 1.167.468 2.151 1.09 2.944 1.901 1.699 1.737 2.263 4.07 2.263 6.729 0 .736-.027 1.465-.105 2.171.461.923.954 2.174 1.288 3.029 2.513.728 4.461 3.441 5.205 5.308.081.205.115.424.115.645v5.318c0 .252-.04.502-.166.72ZM24.325 22.031h-.688a8.52 8.52 0 0 1-.709 1.016c-1.537 1.892-3.833 2.98-7.008 2.98-3.447 0-5.972-.717-7.557-2.514a4.408 4.408 0 0 1-.171-.21l-.195.21v13.155c2.867 1.558 9.02 4.353 15.984 4.353s13.117-2.795 15.984-4.353V23.513l-.195-.21s-.066.091-.171.21c-1.584 1.797-4.11 2.514-7.557 2.514-3.175 0-5.47-1.088-7.008-2.98a8.637 8.637 0 0 1-.709-1.016h-.033.033Zm-1.969-5.864a14.31 14.31 0 0 0 .127-1.785v-.042c-.003-1.537-.339-2.538-.876-3.152-.681-.78-2.09-1.378-5.06-1.057-3.008.326-4.69 1.073-5.643 2.048-.923.944-1.408 2.356-1.408 4.633 0 2.42.348 3.849 1.115 4.719.729.827 2.165 1.499 5.309 1.499 2.417 0 3.799-.786 4.683-1.873.948-1.168 1.482-2.878 1.753-4.99Zm3.25 0c.271 2.112.805 3.822 1.754 4.99.883 1.087 2.265 1.873 4.682 1.873 3.145 0 4.58-.672 5.309-1.499.767-.87 1.116-2.299 1.116-4.719 0-2.277-.485-3.689-1.408-4.633-.954-.975-2.635-1.722-5.644-2.048-2.969-.321-4.378.277-5.06 1.057-.537.614-.873 1.615-.876 3.152v.042c.002.53.042 1.123.127 1.785Z"/><path d="M28.998 28.516c1.104 0 1.999.895 1.999 1.999v3.998a2 2 0 1 1-3.998 0v-3.998c0-1.104.895-1.999 1.999-1.999Zm-9.996 0c1.104 0 1.999.895 1.999 1.999v3.998a2 2 0 1 1-3.998 0v-3.998c0-1.104.895-1.999 1.999-1.999Z"/></svg>
+<text x="350.0" y="445" font-size="18" fill="#14213d" text-anchor="middle" font-weight="700">Team</text>
+<text x="350.0" y="466" font-size="16" fill="#4a5878" text-anchor="middle">Copilot ×4</text>
+<rect x="460" y="346" width="134" height="132" rx="12" fill="#ffffff" stroke="#6b3fc4" stroke-width="2"/>
+<svg x="505.0" y="362" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#6b3fc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg>
+<text x="527.0" y="429" font-size="18" fill="#14213d" text-anchor="middle" font-weight="700">Egress proxy</text>
+<text x="527.0" y="450" font-size="16" fill="#4a5878" text-anchor="middle">holds the key</text>
+<rect x="44" y="526" width="370" height="68" rx="12" fill="#ffffff" stroke="#c3cde0" stroke-width="2"/>
+<svg x="58" y="537" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#6b3fc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+  <path d="M14 4v4" />
+  <path d="M18 4v4" />
+  <path d="M2 8h20" />
+</svg>
+<text x="118" y="556" font-size="19" fill="#14213d" text-anchor="start" font-weight="700">Dashboard</text>
+<text x="118" y="579" font-size="16" fill="#4a5878" text-anchor="start">runs, calls per key, pull requests</text>
+<rect x="690" y="96" width="230" height="76" rx="12" fill="#ffffff" stroke="#c3cde0" stroke-width="2"/>
+<svg x="704" y="111" width="46" height="46" viewBox="0 0 18 18" ><defs><radialGradient id="i12-fb114c93-7c16-4540-899a-0796041629e6" cx="9" cy="9" r="8.5" gradientUnits="userSpaceOnUse"><stop offset="0.18" stop-color="#5ea0ef" /><stop offset="0.56" stop-color="#5c9fee" /><stop offset="0.69" stop-color="#559ced" /><stop offset="0.78" stop-color="#4a97e9" /><stop offset="0.86" stop-color="#3990e4" /><stop offset="0.93" stop-color="#2387de" /><stop offset="0.99" stop-color="#087bd6" /><stop offset="1" stop-color="#0078d4" /></radialGradient><radialGradient id="i12-ec478bd3-5b38-4e7f-b661-11f355578bff" cx="38.95" cy="182.07" r="9.88" gradientTransform="translate(-28.71 -163.24) scale(0.94 0.94)" gradientUnits="userSpaceOnUse"><stop offset="0.27" stop-color="#ffd70f" /><stop offset="0.49" stop-color="#ffcb12" /><stop offset="0.88" stop-color="#feac19" /><stop offset="1" stop-color="#fea11b" /></radialGradient></defs><path id="i12-aacf8311-a317-400f-b613-74bd00da5ce3" d="M9,.5A8.5,8.5,0,1,0,17.5,9,8.51,8.51,0,0,0,9,.5ZM9,16.34A7.34,7.34,0,1,1,16.34,9,7.34,7.34,0,0,1,9,16.34Z" fill="url(#i12-fb114c93-7c16-4540-899a-0796041629e6)" /><circle cx="9" cy="9" r="7.34" fill="#fff" /><g><path id="i12-bd983c41-db73-40ec-a4f4-da1213fc9924" d="M13.44,7.33a1.84,1.84,0,0,0,0-2.59h0L10.29,1.58a1.83,1.83,0,0,0-2.58,0h0L4.56,4.74a1.84,1.84,0,0,0,0,2.59L7.18,10a.51.51,0,0,1,.15.36v4.88a.63.63,0,0,0,.18.44l1.2,1.2a.41.41,0,0,0,.58,0l1.16-1.16h0l.68-.68a.25.25,0,0,0,0-.34l-.49-.49a.27.27,0,0,1,0-.37l.49-.49a.25.25,0,0,0,0-.34l-.49-.49a.27.27,0,0,1,0-.37l.49-.49a.25.25,0,0,0,0-.34l-.68-.69v-.25ZM9,2.35A1,1,0,0,1,9,4.42,1,1,0,1,1,9,2.35Z" fill="url(#i12-ec478bd3-5b38-4e7f-b661-11f355578bff)" /><path id="i12-ad2e7e44-9bfd-4775-8bf4-8ef26a544921" d="M8.18,15.3h0a.23.23,0,0,0,.38-.17v-4a.24.24,0,0,0-.11-.2h0a.22.22,0,0,0-.34.2v4A.28.28,0,0,0,8.18,15.3Z" fill="#ff9300" opacity="0.75" /><rect id="i12-a996fbff-3936-4b24-b407-369336c143ba" x="6.48" y="5.79" width="5.17" height="0.61" rx="0.28" fill="#ff9300" opacity="0.75" /><rect id="i12-bb12d31c-3352-4a18-87dd-a169a4a8721d" x="6.48" y="6.78" width="5.17" height="0.61" rx="0.28" fill="#ff9300" opacity="0.75" /></g></svg>
+<text x="764" y="130" font-size="19" fill="#14213d" text-anchor="start" font-weight="700">Key Vault</text>
+<text x="764" y="153" font-size="16" fill="#4a5878" text-anchor="start">gateway keys</text>
+<rect x="690" y="300" width="230" height="226" rx="12" fill="#eef6fd" stroke="#0f6cbd" stroke-width="2"/>
+<svg x="775.0" y="316" width="60" height="60" viewBox="0 0 18 18" ><defs><clipPath id="i13-uuid-562db301-56bd-45b0-915c-82a4f2277e80"><rect x=".38" y=".38" width="17.25" height="17.25" fill="none" /></clipPath><linearGradient id="i13-uuid-2859d71d-31ae-4abe-9fcc-0bafc567faf0" x1="-611.4" y1="-205.23" x2="-611.4" y2="-224.06" gradientTransform="translate(617.13 -205.76) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3bd5ff" /><stop offset=".37" stop-color="#0fafff" /><stop offset=".71" stop-color="#9c6cfe" /><stop offset="1" stop-color="#bb45ea" /></linearGradient><linearGradient id="i13-uuid-6097306d-a96e-4b55-af58-8c93ec52e898" x1="-604.85" y1="-207.94" x2="-604.85" y2="-224.5" gradientTransform="translate(617.13 -205.76) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset=".32" stop-color="#0094f0" /><stop offset=".65" stop-color="#6864f6" /><stop offset="1" stop-color="#a931d8" /></linearGradient><radialGradient id="i13-uuid-a5b5da7b-9645-4aae-aa96-a7cb16b4141c" cx="114.65" cy="-115.18" fx="114.65" fy="-115.18" r=".96" gradientTransform="translate(9.87 -881.72) rotate(45) scale(5.47 -5.47)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#29c3ff" /><stop offset=".23" stop-color="#4894fe" /><stop offset=".5" stop-color="#6864f6" /><stop offset=".89" stop-color="#a931d8" /></radialGradient></defs><g clip-path="url(#i13-uuid-562db301-56bd-45b0-915c-82a4f2277e80)"><g><path d="M11.02,1.15c-.55-.5-1.26-.78-2.02-.78-.81,0-1.56.31-2.13.88L1.26,6.87c-.57.57-.88,1.32-.88,2.13s.31,1.56.88,2.13l2.77,2.77,1.2,1.2c.83.83,2.12.94,3.07.33.05-.03.08-.08.08-.13,0-.05-.01-.11-.05-.15l-5.55-5.55c-.16-.16-.25-.38-.25-.6s.09-.44.25-.6l3.8-3.8,1.82-1.82.39-.38c.59-.59,1.35-.9,2.12-.93.08,0,.14-.05.17-.12.02-.07,0-.15-.05-.19Z" fill="url(#i13-uuid-2859d71d-31ae-4abe-9fcc-0bafc567faf0)" /><path d="M16.74,6.87l-3.97-3.97c-.83-.83-2.12-.94-3.07-.33-.05.03-.08.08-.08.13,0,.05.01.11.05.15l5.55,5.55c.16.16.25.38.25.6s-.09.44-.25.6l-3.8,3.79-1.82,1.82-.39.38c-.59.59-1.34.89-2.11.93h-.01c-.07,0-.14.05-.16.12-.03.07,0,.15.05.19.55.5,1.27.78,2.02.78.8,0,1.56-.31,2.13-.88l5.62-5.62c.57-.57.88-1.32.88-2.13s-.31-1.56-.88-2.13Z" fill="url(#i13-uuid-6097306d-a96e-4b55-af58-8c93ec52e898)" /><path d="M9,11.59c1.43,0,2.59-1.16,2.59-2.59s-1.16-2.59-2.59-2.59-2.59,1.16-2.59,2.59,1.16,2.59,2.59,2.59Z" fill="url(#i13-uuid-a5b5da7b-9645-4aae-aa96-a7cb16b4141c)" /></g></g><rect width="18" height="18" fill="none" /></svg>
+<text x="805.0" y="404" font-size="21" fill="#14213d" text-anchor="middle" font-weight="700">Azure AI Gateway</text>
+<text x="805.0" y="434" font-size="17" fill="#4a5878" text-anchor="middle">alias &quot;chat&quot;</text>
+<text x="805.0" y="459" font-size="17" fill="#4a5878" text-anchor="middle">400K tokens/min/key</text>
+<text x="805.0" y="484" font-size="17" fill="#4a5878" text-anchor="middle">$10/month cost limit</text>
+<text x="805.0" y="509" font-size="17" fill="#4a5878" text-anchor="middle">logs every call</text>
+<rect x="1000" y="300" width="176" height="226" rx="12" fill="#f6f1fd" stroke="#6b3fc4" stroke-width="2"/>
+<svg x="1058" y="316" width="60" height="60" viewBox="0 0 18 18" ><defs><linearGradient id="i14-uuid-5a7bd7fa-6937-44bd-a5ba-e23eddbb6d35" x1="10.91" y1="13.66" x2="13.62" y2="13.66" gradientTransform="translate(0 20) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#302ec9" /><stop offset=".12" stop-color="#151698" /><stop offset=".25" stop-color="#0a0b7e" /><stop offset=".43" stop-color="#090c7f" /><stop offset=".51" stop-color="#141698" /><stop offset=".61" stop-color="#282ac4" /><stop offset=".77" stop-color="#8e8ff4" /><stop offset=".85" stop-color="#a7a6f7" /><stop offset=".91" stop-color="#cacafb" /><stop offset="1" stop-color="#fff" /></linearGradient><linearGradient id="i14-uuid-a9b2ac78-bff0-475d-89df-2c97f2122f93" x1="12.26" y1="8.32" x2="12.26" y2="18.23" gradientTransform="translate(0 20) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset=".02" stop-color="#201ba6" /><stop offset=".64" stop-color="#2d29c7" /><stop offset="1" stop-color="#201ba6" /></linearGradient><linearGradient id="i14-uuid-03b3b70c-1c8d-4b3f-9935-d9da2b20de2f" x1="14.19" y1="8.27" x2="14.19" y2="14.47" gradientTransform="translate(0 20) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3530c3" /><stop offset=".5" stop-color="#6d71d1" /><stop offset=".97" stop-color="#c0bff5" /><stop offset="1" stop-color="#e3e4ff" /></linearGradient><linearGradient id="i14-uuid-cabc8ec9-3293-44b8-a33b-70823f583b30" x1="6.51" y1="3" x2="6.51" y2="19.15" gradientTransform="translate(0 20) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#302ec9" /><stop offset=".45" stop-color="#302ec9" /><stop offset=".95" stop-color="#cacafb" /><stop offset="1" stop-color="#7f7eaf" /></linearGradient></defs><path d="M11.96,11.68s.07-.1.07-.24v-3.87c0-.85.66-1.76,1.59-2.03-.06-.19-.64-2.11-.81-2.65-.17-.56-.67-1.9-1.29-1.9,0,0,0,0-.01,0h0s-.09.05-.13.13c-.32.58-.46,3.02-.46,4.84v2.26c.27.97.91,3.22.96,3.35,0,0,.05.1.09.1h0Z" fill="url(#i14-uuid-5a7bd7fa-6937-44bd-a5ba-e23eddbb6d35)" /><path d="M11.96,11.68s.07-.1.07-.24v-3.87c0-.85.66-1.76,1.59-2.03-.06-.19-.64-2.11-.81-2.65-.17-.56-.67-1.9-1.29-1.9,0,0,0,0-.01,0h0s-.09.05-.13.13c-.32.58-.46,3.02-.46,4.84v2.26c.27.97.91,3.22.96,3.35,0,0,.05.1.09.1h0Z" fill="url(#i14-uuid-a9b2ac78-bff0-475d-89df-2c97f2122f93)" /><path d="M16.01,5.46h-1.81c-1.21,0-2.17,1.09-2.17,2.11v3.87c0,.14-.04.24-.07.24s-.09-.1-.09-.1c0,0,.07.21.17.21h1.98c.62,0,2.48-.61,2.48-2.52v-3.25c0-.41-.24-.55-.49-.55Z" fill="url(#i14-uuid-03b3b70c-1c8d-4b3f-9935-d9da2b20de2f)" /><path d="M2.34,17h5.38c2.35,0,3.2-2.03,3.2-3.81v-7.23c0-2.08.19-4.97.61-4.97h-3.23c-.77,0-1.43.82-2.18,2.48-.75,1.66-4.36,11.87-4.52,12.36-.26.79-.02,1.16.74,1.16Z" fill="url(#i14-uuid-cabc8ec9-3293-44b8-a33b-70823f583b30)" /></svg>
+<text x="1088" y="404" font-size="21" fill="#14213d" text-anchor="middle" font-weight="700">Foundry</text>
+<text x="1088" y="434" font-size="17" fill="#4a5878" text-anchor="middle">gpt-5.4-mini</text>
+<text x="1088" y="459" font-size="17" fill="#4a5878" text-anchor="middle">East US 2</text>
+<text x="1088" y="484" font-size="17" fill="#4a5878" text-anchor="middle">780K tokens/min</text>
+<text x="1088" y="509" font-size="17" fill="#4a5878" text-anchor="middle">key auth disabled</text>
+<rect x="690" y="640" width="486" height="84" rx="12" fill="#ffffff" stroke="#c3cde0" stroke-width="2"/>
+<svg x="706" y="659" width="46" height="46" viewBox="0 0 18 18" ><defs><radialGradient id="i15-a7a1c431-6c6d-4a8f-9a69-8da437e5b0c5" cx="9" cy="7.35" r="6.42" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#b77af4" /><stop offset="0.21" stop-color="#b378f2" /><stop offset="0.43" stop-color="#a672ed" /><stop offset="0.65" stop-color="#9267e4" /><stop offset="0.88" stop-color="#7559d8" /><stop offset="1" stop-color="#624fd0" /></radialGradient><linearGradient id="i15-ec0c4f0d-5c8e-4882-96a1-89d61808eb49" x1="9.02" y1="3.91" x2="9.08" y2="11.49" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f2f2f2" /><stop offset="0.23" stop-color="#f1f1f2" stop-opacity="0.99" /><stop offset="0.37" stop-color="#ededf1" stop-opacity="0.95" /><stop offset="0.48" stop-color="#e7e5f0" stop-opacity="0.89" /><stop offset="0.58" stop-color="#dedbee" stop-opacity="0.81" /><stop offset="0.67" stop-color="#d3ceeb" stop-opacity="0.7" /><stop offset="0.76" stop-color="#c4bee8" stop-opacity="0.57" /><stop offset="0.84" stop-color="#b4abe5" stop-opacity="0.41" /><stop offset="0.92" stop-color="#a095e1" stop-opacity="0.22" /><stop offset="0.99" stop-color="#8b7ddc" stop-opacity="0.02" /><stop offset="1" stop-color="#897bdc" stop-opacity="0" /></linearGradient></defs><path d="M10.23,17.39l.81-.87V14.2H7v2.32l.81.87A.32.32,0,0,0,8,17.5h2A.32.32,0,0,0,10.23,17.39Z" fill="#cecece" /><path d="M9,.5A5.89,5.89,0,0,0,3.09,7.07c.27,2.47,2.62,3.62,3.29,6.75a.49.49,0,0,0,.47.38h4.3a.49.49,0,0,0,.47-.38c.67-3.13,3-4.28,3.29-6.75A5.89,5.89,0,0,0,9,.5ZM7,14.2" fill="url(#i15-a7a1c431-6c6d-4a8f-9a69-8da437e5b0c5)" /><path d="M11.46,3.79a1.4,1.4,0,0,0-1.35,1.44V6H8V5.23A1.41,1.41,0,0,0,6.59,3.79,1.4,1.4,0,0,0,5.24,5.23,1.41,1.41,0,0,0,6.59,6.68h.64v6a.36.36,0,0,0,.72,0v-6h2.16v6a.36.36,0,1,0,.72,0v-6h.63a1.4,1.4,0,0,0,1.35-1.45A1.4,1.4,0,0,0,11.46,3.79ZM7.23,6H6.55a.74.74,0,0,1-.68-.77.74.74,0,0,1,.68-.77.74.74,0,0,1,.68.77Zm4.28,0h-.68V5.19a.68.68,0,1,1,1.35,0A.73.73,0,0,1,11.51,6Z" fill="url(#i15-ec0c4f0d-5c8e-4882-96a1-89d61808eb49)" /><polygon points="6.96 15.8 11.04 15.01 11.04 14.56 6.96 15.36 6.96 15.8" fill="#999" /><polygon points="11.04 16.11 11.04 15.67 6.96 16.48 6.96 16.52 7.27 16.86 11.04 16.11" fill="#999" /></svg>
+<text x="766" y="678" font-size="19" fill="#14213d" text-anchor="start" font-weight="700">Application Insights</text>
+<text x="766" y="701" font-size="16" fill="#4a5878" text-anchor="start">requests per key</text>
+<svg x="962" y="659" width="46" height="46" viewBox="0 0 18 18" ><defs><linearGradient id="i16-a997e203-1d7d-4cb9-b131-5dc44e029b46" x1="5.23" y1="17.45" x2="5.23" y2="8.09" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1988d9" /><stop offset="0.9" stop-color="#54aef0" /></linearGradient><linearGradient id="i16-e122e9d8-aee5-4f1a-a60e-b1eae355daa5" x1="11.5" y1="12.45" x2="11.5" y2="0.55" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#198ab3" /><stop offset="0.01" stop-color="#198bb4" /><stop offset="0.44" stop-color="#27b2d7" /><stop offset="0.79" stop-color="#2fcbed" /><stop offset="1" stop-color="#32d4f5" /></linearGradient></defs><path d="M5.59,13.13H9.91v4.32H5.59ZM1.15,17.45H4.87V13.13H.55v3.72A.6.6,0,0,0,1.15,17.45Zm-.6-5H4.87V8.09H.55Z" fill="url(#i16-a997e203-1d7d-4cb9-b131-5dc44e029b46)" /><path d="M11.5.55a5.89,5.89,0,0,1,5.95,6,5.89,5.89,0,0,1-5.95,5.95H5.55V6.5A5.89,5.89,0,0,1,11.5.55Z" fill-rule="evenodd" fill="url(#i16-e122e9d8-aee5-4f1a-a60e-b1eae355daa5)" /><rect x="7.59" y="5.65" width="1.36" height="4.08" fill="#fff" /><rect x="10.31" y="7.01" width="1.36" height="2.72" fill="#fff" /><rect x="13.03" y="4.29" width="1.36" height="5.44" fill="#fff" /></svg>
+<text x="1022" y="678" font-size="19" fill="#14213d" text-anchor="start" font-weight="700">Log Analytics</text>
+<text x="1022" y="701" font-size="16" fill="#4a5878" text-anchor="start">KQL queries</text>
+<rect x="44" y="656" width="370" height="68" rx="12" fill="#ffffff" stroke="#c3cde0" stroke-width="2"/>
+<svg x="58" y="667" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#6b3fc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z" />
+  <path d="M20.054 15.987H3.946" />
+</svg>
+<text x="118" y="686" font-size="19" fill="#14213d" text-anchor="start" font-weight="700">Owner&#x27;s Mac</text>
+<text x="118" y="709" font-size="16" fill="#4a5878" text-anchor="start">SSH tunnel, NSG allows one IP</text>
+<path d="M690 134H527V342" fill="none" stroke="#4a5878" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="646" cy="134" r="15" fill="#0f6cbd"/>
+<text x="646" y="140" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<path d="M414 412H456" fill="none" stroke="#4a5878" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="436" cy="386" r="15" fill="#0f6cbd"/>
+<text x="436" y="392" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<path d="M594 412H686" fill="none" stroke="#4a5878" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="646" cy="412" r="15" fill="#0f6cbd"/>
+<text x="646" y="418" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<path d="M920 412H996" fill="none" stroke="#4a5878" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="957" cy="412" r="15" fill="#0f6cbd"/>
+<text x="957" y="418" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<path d="M805 526V636" fill="none" stroke="#4a5878" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="805" cy="581" r="15" fill="#0f6cbd"/>
+<text x="805" y="587" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<path d="M690 682H646V560H418" fill="none" stroke="#4a5878" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="646" cy="632" r="15" fill="#0f6cbd"/>
+<text x="646" y="638" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">6</text>
+<path d="M229 656V598" fill="none" stroke="#4a5878" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="229" cy="632" r="15" fill="#0f6cbd"/>
+<text x="229" y="638" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">7</text>
+<circle cx="42" cy="778" r="15" fill="#0f6cbd"/>
+<text x="42" y="784" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="68" y="784" font-size="17" fill="#14213d" text-anchor="start">VM managed identity reads each run&#x27;s gateway key</text>
+<circle cx="42" cy="818" r="15" fill="#0f6cbd"/>
+<text x="42" y="824" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="68" y="824" font-size="17" fill="#14213d" text-anchor="start">Agents call the model; they never see the key</text>
+<circle cx="42" cy="858" r="15" fill="#0f6cbd"/>
+<text x="42" y="864" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="68" y="864" font-size="17" fill="#14213d" text-anchor="start">Proxy calls the gateway with that run&#x27;s key</text>
+<circle cx="42" cy="898" r="15" fill="#0f6cbd"/>
+<text x="42" y="904" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="68" y="904" font-size="17" fill="#14213d" text-anchor="start">Gateway signs in to Foundry with managed identity</text>
+<circle cx="627" cy="778" r="15" fill="#0f6cbd"/>
+<text x="627" y="784" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="653" y="784" font-size="17" fill="#14213d" text-anchor="start">Gateway exports telemetry for every call</text>
+<circle cx="627" cy="818" r="15" fill="#0f6cbd"/>
+<text x="627" y="824" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">6</text>
+<text x="653" y="824" font-size="17" fill="#14213d" text-anchor="start">Dashboard reads calls and 429s per key</text>
+<circle cx="627" cy="858" r="15" fill="#0f6cbd"/>
+<text x="627" y="864" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">7</text>
+<text x="653" y="864" font-size="17" fill="#14213d" text-anchor="start">Owner watches live through the tunnel</text></svg>

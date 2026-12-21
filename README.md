@@ -12,11 +12,24 @@ A learning project in two parts, companion to the blog post
    [ProgramBench](https://github.com/facebookresearch/ProgramBench) task (rebuild `ditaa` from its binary):
    one Codex agent vs four Codex agents vs four Copilot CLI agents, same token rate.
 
+[![Watch the 5-minute video: replay of the agent runs](docs/media/video-poster.jpg)](https://www.hkaanturgut.com/blog/azure-ai-gateway-in-practice/#the-video)
+
+*Click to play in the browser (5 min, no sound).*
+
 > **Two products share the name.** "AI gateway in API Management" is a set of policies on the APIM
 > gateway. "Azure AI Gateway" is a separate resource with its own portal and CLI (`az aigateway`).
 > This repo uses the standalone one. See [docs/apim-vs-ai-gateway.md](docs/apim-vs-ai-gateway.md).
 
+## Part 1 architecture
+
+![Architecture: an app calls the chat alias on Azure AI Gateway with one key; the gateway routes to Foundry East US 2 first and Sweden Central second, and logs to Application Insights](docs/diagrams/gateway.png)
+
 ## Part 2 architecture
+
+![Architecture: agent containers on an Azure VM call an egress proxy, which calls Azure AI Gateway with one key per run; the gateway calls gpt-5.4-mini in Foundry with its managed identity and logs to Application Insights, which feeds the dashboard](docs/diagrams/agent-teams.png)
+
+<details>
+<summary>Text version of this diagram</summary>
 
 ```
   Azure VM (Docker, Agensh 1.5)                 Azure AI Gateway                 Foundry
@@ -28,6 +41,8 @@ A learning project in two parts, companion to the blog post
         ▲ SSH tunnel (NSG: owner IP only)                  ▼
      dashboard on the Mac                         Application Insights
 ```
+
+</details>
 
 ## Results (2026-12-20, details in [evidence/agent-teams/RESULTS.md](evidence/agent-teams/RESULTS.md))
 
@@ -60,7 +75,8 @@ One task and one run each: a direction, not a statistic.
 | `agensh/` | VM setup, worker images, run launcher, dashboard, hardening (`harden.py`, `watchdog.sh`, `gate.py`), analysis (`compare.py`, `timeline.py`, `worker_report.py`, `jarwatch.py`) |
 | `evidence/agent-teams/` | Results, eval files, run timeline, dashboard snapshots |
 | `part1-gateway/` | Part 1: scripts, demo app, findings, evidence |
-| `docs/` | Plan, sources, APIM vs AI Gateway |
+| `tools/make_diagrams.py` | Draws the architecture diagrams in `docs/diagrams/` |
+| `docs/` | Plan, sources, APIM vs AI Gateway, diagrams |
 
 ## Run Part 2
 
@@ -91,4 +107,4 @@ Sources are listed in [docs/sources.md](docs/sources.md).
 
 ## License
 
-MIT
+MIT. Product icons in [docs/diagrams/icons](docs/diagrams/icons/README.md) keep their own licenses and trademarks.
