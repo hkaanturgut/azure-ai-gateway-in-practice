@@ -1,6 +1,6 @@
 # Plan: how many agents are worth it?
 
-Status (2026-12-21): **load test done, round running.** Scores follow in `evidence/team-size/`.
+Status (2026-12-21): **round done.** Results: [evidence/team-size/RESULTS.md](../evidence/team-size/RESULTS.md).
 This replaces the "one agent vs a team of four" question in [PLAN.md](PLAN.md).
 
 ## Why a new round
@@ -30,10 +30,10 @@ The Copilot result from run 2 stands as a separate finding.
 
 | # | Step | Estimate (USD) | Status |
 |---|---|---|---|
-| 1 | Stop the VM until the round starts | saves about $19/day | to do |
-| 2 | 10-minute load test: how many tokens per minute the model really serves | a few dollars | script ready |
-| 3 | One round: 1, 2, 4 and 8 agents, all Codex, all Java, same prompt, 45 min each | about $35, 4 to 6 h | script ready |
-| 4 | Compare score, score over time, cost per passed test and throttling | $0 | script ready |
+| 1 | Stop the VM until the round starts | saves about $19/day | done (the VM stops itself after a round) |
+| 2 | 10-minute load test: how many tokens per minute the model really serves | a few dollars | done |
+| 3 | One round: 1, 2, 4 and 8 agents, all Codex, all Java, same prompt, 45 min each | about $35, 4 to 6 h | done: $15 of tokens, 6.5 h with scoring |
+| 4 | Compare score, score over time, cost per passed test and throttling | $0 | done |
 | 5 | Repeat twice if the trend looks interesting, since one run can be luck | about $70 | after January 10 |
 
 One round now, the repeats after January 10.
