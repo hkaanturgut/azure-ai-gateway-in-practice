@@ -30,6 +30,7 @@ SUB = os.environ.get("AZURE_SUBSCRIPTION_ID", "fc4b39c5-adad-4de0-a91a-06dd08aa2
 DEPLOYMENT = "agent-teams"
 RUNS = ["solo", "team-codex", "team-copilot", "codex-1", "codex-2", "codex-4", "codex-8"]
 TOKEN_LIMIT_PER_MIN = int(os.environ.get("TOKEN_LIMIT_PER_MIN", "400000"))
+ACTIVE_REGION = os.environ.get("ACTIVE_REGION", "primary")  # which Foundry account serves `chat`
 COST_LIMIT_PER_MONTH = float(os.environ.get("COST_LIMIT_PER_MONTH", "10"))
 
 
@@ -78,11 +79,11 @@ def main() -> None:
 
     step("Aliases")
     az("aigateway", "model-alias", "set", *G, "--name", "chat", "--routing-name", "chat",
-       "--backend-model", f"resource-id={primary}/models/gpt-mini", "priority=0", "weight=100")
+       "--backend-model", f"resource-id={secondary if ACTIVE_REGION == 'secondary' else primary}/models/gpt-mini", "priority=0", "weight=100")
     # One backend only: Codex/Copilot replay encrypted reasoning items that only the
     # Foundry account which produced them can decrypt. A failover mid-session returns
     # 400 invalid_encrypted_content (seen live 2026-12-20). Secondary stays imported.
-    print("  chat -> gpt-mini (eastus2 only; secondary imported, not routed)")
+    print(f"  chat -> gpt-mini ({ACTIVE_REGION} account only; the other one is imported, not routed)")
 
     step("Runtime keys -> Key Vault")
     for run in RUNS:

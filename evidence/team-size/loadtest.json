@@ -1,0 +1,71 @@
+{
+ "model_region_used": "swedencentral",
+ "tokens_per_min": 1406159,
+ "reached_limit": true,
+ "stopped_at_max_usd": false,
+ "eastus2": {
+  "at": "2026-12-21T16:11:40Z",
+  "method": "streamed calls through the gateway, about 25K input tokens each, 40 s per step",
+  "tokens_per_min": 1145230,
+  "reached_limit": true,
+  "stopped_at_max_usd": false,
+  "steps": [
+   {
+    "callers": 1,
+    "calls": 7,
+    "ok": 6,
+    "timeouts": 1,
+    "refused_503": 0,
+    "tokens_per_min": 157771
+   },
+   {
+    "callers": 2,
+    "calls": 19,
+    "ok": 18,
+    "timeouts": 1,
+    "refused_503": 0,
+    "tokens_per_min": 635050
+   },
+   {
+    "callers": 4,
+    "calls": 47,
+    "ok": 41,
+    "timeouts": 2,
+    "refused_503": 4,
+    "tokens_per_min": 1145230
+   },
+   {
+    "callers": 8,
+    "calls": 191,
+    "ok": 52,
+    "tokens_per_min": 383728
+   }
+  ]
+ },
+ "swedencentral": {
+  "at": "2026-12-21T16:26Z",
+  "key_limit_tokens_per_min": 800000,
+  "steps": [
+   {
+    "callers": 4,
+    "calls": 119,
+    "ok": 55,
+    "tokens_per_min": 1406159
+   },
+   {
+    "callers": 2,
+    "calls": 47,
+    "ok": 14,
+    "tokens_per_min": 541035
+   }
+  ],
+  "tiny_calls": {
+   "n": 150,
+   "hung": 1
+  }
+ },
+ "eastus2_tiny_calls": {
+  "n": 200,
+  "hung": 12
+ }
+}

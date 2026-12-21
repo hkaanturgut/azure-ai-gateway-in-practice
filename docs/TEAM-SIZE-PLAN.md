@@ -1,6 +1,6 @@
 # Plan: how many agents are worth it?
 
-Status (2026-12-21): **tooling ready, round not run yet.** There are no results for these team sizes.
+Status (2026-12-21): **load test done, round running.** Scores follow in `evidence/team-size/`.
 This replaces the "one agent vs a team of four" question in [PLAN.md](PLAN.md).
 
 ## Why a new round
@@ -38,11 +38,11 @@ The Copilot result from run 2 stands as a separate finding.
 
 One round now, the repeats after January 10.
 
-| Agents | Model cost per run | Tokens/min needed | At 1M tokens/min |
+| Agents | Model cost per run | Tokens/min needed | At 800K tokens/min |
 |---|---|---|---|
 | 1 | $2 | 0.3M | fits |
 | 2 | $4 | 0.6M | fits |
-| 4 | $8 | 1.2M | about the limit |
+| 4 | $8 | 1.2M | some throttling |
 | 8 | $17 | 2.3M | probably throttled |
 
 These estimates assume every agent works at the solo agent's pace from run 2. If 8 agents are throttled, their score says
@@ -61,13 +61,13 @@ Azure steps, from the repo root on your machine. `<sub>` is the subscription id.
 ```sh
 az vm deallocate --subscription <sub> -g rg-agt-agent-teams -n vm-agt-agents   # step 1: disk and data stay
 az vm start      --subscription <sub> -g rg-agt-agent-teams -n vm-agt-agents   # when you're ready for step 2
-TOKEN_LIMIT_PER_MIN=1000000 COST_LIMIT_PER_MONTH=25 python3 tools/gateway.py   # four new keys, equal higher limits
+ACTIVE_REGION=secondary TOKEN_LIMIT_PER_MIN=800000 COST_LIMIT_PER_MONTH=25 python3 tools/gateway.py   # four new keys, equal higher limits
 ```
 
-- **1M tokens/min** is the subscription's whole quota for this model, so the key is no longer the bottleneck.
+- **800K tokens/min** sits just above the deployment's 780K capacity. See the load test below for why it isn't higher.
+- **`ACTIVE_REGION=secondary`** sends `chat` to Sweden Central, with the two regions' capacities swapped (780K and 100K).
 - **$25/month** replaces $10 because the 8-agent run is estimated at $17. The gateway didn't meter this model's cost in run 2,
   but if it starts to, a $10 cap would cut that run off halfway.
-- Check the Foundry deployment's capacity too. It was 780K in run 2, and the load test shows what you get.
 
 Then copy `agensh/` to the VM as one folder, and on the VM:
 
@@ -80,9 +80,24 @@ nohup bash agensh/round.sh > ~/round.log 2>&1 &         # steps 3 and 4: ends wi
 
 `round.sh` won't start without the brief rules, the reference hash and a load test. It preflights all four sizes before the
 first one runs. Results land in `~/round/report.json`, with a Markdown table at the end of `~/round.log`.
-Start the dashboard with `DASH_ROUND=size DASH_LIMIT="1M tokens/min, $25/month" DASH_SINCE=<start time>` to watch it.
+Start the dashboard with `DASH_ROUND=size DASH_LIMIT="800K tokens/min, $25/month" DASH_SINCE=<start time>` to watch it.
 
 Deallocate the VM again when you see `ROUND-DONE`.
+
+## What the load test found (2026-12-21)
+
+Numbers: [`evidence/team-size/loadtest.json`](../evidence/team-size/loadtest.json).
+
+1. **More callers, less throughput.** With the key limit out of the way (5M/min), 4 callers got 1.15M tokens/min and
+   8 callers got 0.38M. When Foundry returns 429, the gateway's circuit breaker opens. With one backend in the pool,
+   *every* caller then gets `503` until it closes. A key limit near the model's capacity makes the gateway refuse
+   single calls instead.
+2. **East US 2 was stalling.** The gateway's logs show calls hanging with no answer from about 06:00 UTC that day, and
+   none the day before. 12 of 200 tiny calls through the gateway hung for more than 15 seconds. Calls straight to that
+   Foundry endpoint hung too, so the gateway was not the cause. Sweden Central had no stall in 200 direct calls.
+3. **So the round runs on Sweden Central.** Switching took one alias change and a capacity swap; no agent setting
+   changed. It was done before the round, because agents can't change region mid-session (run 0 in
+   [RESULTS.md](../evidence/agent-teams/RESULTS.md)).
 
 ## What is measured
 

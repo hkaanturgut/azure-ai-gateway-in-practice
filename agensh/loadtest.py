@@ -46,7 +46,7 @@ def main() -> None:
             "Authorization": f"Bearer {env['LLM_UPSTREAM_TOKEN']}", "Content-Type": "application/json"})
         start, tokens, usd = time.time(), 0, 0.0
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=30) as r:
                 status, u = r.status, json.load(r).get("usage") or {}
             cached = (u.get("input_tokens_details") or {}).get("cached_tokens", 0)
             tokens = u.get("input_tokens", 0) + u.get("output_tokens", 0)
