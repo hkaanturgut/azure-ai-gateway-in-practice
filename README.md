@@ -1,3 +1,5 @@
+[![More agents = better code? Agensh coding teams behind Azure AI Gateway. Score on the same coding task, 45 min, same token limit: 1 agent 17.9%, 2 agents 17.2%, 4 agents 23.0%, 8 agents no score. Stack: Microsoft Agensh, Azure AI Gateway, Microsoft Foundry](docs/media/thumbnail.png)](https://www.hkaanturgut.com/blog/azure-ai-gateway-in-practice/)
+
 # Agent teams on Azure: Azure AI Gateway + Microsoft Agensh
 
 A learning project in two parts, companion to the blog post
