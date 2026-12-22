@@ -1,0 +1,24 @@
+pbench-worker1: 126 tool calls, first 0m last 44m, pushes at [21]
+   {'run reference': 22, 'board': 6, 'python': 15, 'java': 22, 'git commit': 1, 'git push': 1}
+   events {'tool.begin': 126, 'tool.end': 126, 'session.begin': 2, 'turn.begin': 2, 'turn.end': 2, 'session.end': 2}
+pbench-worker2: 115 tool calls, first 1m last 37m, pushes at []
+   {'run reference': 18, 'java': 29, 'board': 8, 'python': 5, 'git commit': 1}
+   events {'tool.begin': 115, 'tool.end': 115, 'session.begin': 2, 'turn.begin': 2, 'turn.end': 2, 'session.end': 2}
+pbench-worker3: 116 tool calls, first 1m last 34m, pushes at []
+   {'run reference': 23, 'board': 7, 'java': 32, 'python': 7}
+   events {'tool.begin': 116, 'tool.end': 116, 'session.begin': 2, 'turn.begin': 2, 'turn.end': 2, 'session.end': 2}
+pbench-worker4: 86 tool calls, first 2m last 44m, pushes at [42]
+   {'run reference': 11, 'board': 5, 'java': 7, 'python': 2, 'git push': 1, 'git commit': 1}
+   events {'tool.begin': 86, 'tool.end': 86, 'session.begin': 1, 'turn.begin': 1, 'turn.end': 1, 'session.end': 1}
+pbench-worker5: 79 tool calls, first 2m last 35m, pushes at [29]
+   {'run reference': 14, 'board': 4, 'python': 9, 'java': 23, 'git commit': 1, 'git push': 1}
+   events {'tool.begin': 79, 'tool.end': 79, 'session.begin': 1, 'turn.begin': 1, 'turn.end': 1, 'session.end': 1}
+pbench-worker6: 121 tool calls, first 3m last 44m, pushes at []
+   {'java': 18, 'run reference': 13, 'board': 3, 'python': 13}
+   events {'tool.begin': 121, 'tool.end': 121, 'session.begin': 1, 'turn.begin': 1, 'turn.end': 1, 'session.end': 1}
+pbench-worker7: 126 tool calls, first 3m last 44m, pushes at []
+   {'run reference': 32, 'board': 5, 'python': 8, 'java': 39}
+   events {'tool.begin': 126, 'tool.end': 126, 'session.begin': 2, 'turn.begin': 2, 'turn.end': 2, 'session.end': 2}
+pbench-worker8: 85 tool calls, first 4m last 37m, pushes at []
+   {'run reference': 19, 'board': 6, 'java': 11, 'python': 1}
+   events {'tool.begin': 85, 'tool.end': 84, 'session.begin': 2, 'turn.begin': 2, 'turn.end': 2, 'session.end': 2}

@@ -1,0 +1,126 @@
+{
+  "codex-1": {
+    "agents": 1,
+    "run_id": "codex-1-20261221T162725Z",
+    "scores": {
+      "45": {
+        "passed": 109,
+        "tests": 609,
+        "score": 17.9
+      },
+      "15": {
+        "passed": 109,
+        "tests": 609,
+        "score": 17.9
+      },
+      "30": {
+        "passed": 109,
+        "tests": 609,
+        "score": 17.9
+      }
+    },
+    "calls": 372,
+    "refused_429": 0,
+    "refused_503": 0,
+    "input_tokens": 18188117,
+    "cached_input_tokens": 17628160,
+    "output_tokens": 192083,
+    "cost_usd": 2.61,
+    "cost_per_passed_test_usd": 0.0239,
+    "waiting_agent_minutes": 0.0,
+    "merge_calls": 3,
+    "merge_agent_minutes": 0.0
+  },
+  "codex-2": {
+    "agents": 2,
+    "run_id": "codex-2-20261221T171430Z",
+    "scores": {
+      "45": {
+        "passed": 105,
+        "tests": 609,
+        "score": 17.24
+      },
+      "15": {
+        "passed": 116,
+        "tests": 609,
+        "score": 19.05
+      },
+      "30": {
+        "passed": 82,
+        "tests": 609,
+        "score": 13.46
+      }
+    },
+    "calls": 450,
+    "refused_429": 30,
+    "refused_503": 0,
+    "input_tokens": 23122334,
+    "cached_input_tokens": 22645760,
+    "output_tokens": 254372,
+    "cost_usd": 3.2,
+    "cost_per_passed_test_usd": 0.0305,
+    "waiting_agent_minutes": 3.8,
+    "merge_calls": 1,
+    "merge_agent_minutes": 0.0
+  },
+  "codex-4": {
+    "agents": 4,
+    "run_id": "codex-4-20261221T180138Z",
+    "scores": {
+      "45": {
+        "passed": 140,
+        "tests": 609,
+        "score": 22.99
+      },
+      "15": {
+        "passed": 0,
+        "score": 0.0,
+        "nothing_merged": true
+      },
+      "30": {
+        "passed": 140,
+        "tests": 609,
+        "score": 22.99
+      }
+    },
+    "calls": 779,
+    "refused_429": 253,
+    "refused_503": 0,
+    "input_tokens": 30047825,
+    "cached_input_tokens": 29592448,
+    "output_tokens": 380105,
+    "cost_usd": 4.27,
+    "cost_per_passed_test_usd": 0.0305,
+    "waiting_agent_minutes": 59.9,
+    "merge_calls": 1,
+    "merge_agent_minutes": 0.0
+  },
+  "codex-8": {
+    "agents": 8,
+    "run_id": "codex-8-20261221T184847Z",
+    "scores": {
+      "45": {
+        "error": "stathissideris__ditaa.f2286c4: ERROR test branches that did not run: 5695bac60382"
+      },
+      "15": {
+        "passed": 0,
+        "score": 0.0,
+        "nothing_merged": true
+      },
+      "30": {
+        "error": "stathissideris__ditaa.f2286c4: ERROR test branches that did not run: 5695bac60382"
+      }
+    },
+    "calls": 1323,
+    "refused_429": 586,
+    "refused_503": 0,
+    "input_tokens": 35555789,
+    "cached_input_tokens": 34855424,
+    "output_tokens": 488133,
+    "cost_usd": 5.34,
+    "cost_per_passed_test_usd": null,
+    "waiting_agent_minutes": 204.6,
+    "merge_calls": 5,
+    "merge_agent_minutes": 0.0
+  }
+}

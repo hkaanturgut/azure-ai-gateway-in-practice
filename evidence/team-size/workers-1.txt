@@ -1,0 +1,3 @@
+pbench-worker1: 353 tool calls, first 0m last 40m, pushes at [5, 34, 34, 34, 35]
+   {'run reference': 51, 'board': 11, 'java': 72, 'python': 16, 'git commit': 4, 'git push': 5}
+   events {'tool.begin': 353, 'tool.end': 353, 'turn.begin': 6, 'turn.end': 6, 'session.begin': 5, 'session.end': 5}

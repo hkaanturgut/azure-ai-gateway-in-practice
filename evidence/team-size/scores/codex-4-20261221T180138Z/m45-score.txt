@@ -1,0 +1,4 @@
+stathissideris__ditaa.f2286c4
+  RAW / CLI        140/609 = 22.99   (CLI table prints 23)
+  CANONICAL-KEPT   140/609 = 22.99
+  dedup            609 rows -> 609 canonical names

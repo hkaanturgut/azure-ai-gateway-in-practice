@@ -8,6 +8,10 @@ Forwards (Mac -> VM loopback; ports come from each run's Agensh profile):
     solo          Gitea localhost:24560   Mattermost localhost:24562
     team-codex    Gitea localhost:24960   Mattermost localhost:24962
     team-copilot  Gitea localhost:25360   Mattermost localhost:25362
+    codex-1       Gitea localhost:25760   Mattermost localhost:25762
+    codex-2       Gitea localhost:26160   Mattermost localhost:26162
+    codex-4       Gitea localhost:26560   Mattermost localhost:26562
+    codex-8       Gitea localhost:26960   Mattermost localhost:26962
     dashboard     localhost:8080
 
     uv run tools/tunnel.py --key ~/.ssh/agt_vm_ed25519   # break-glass key instead of Entra
@@ -28,7 +32,8 @@ SUB = os.environ.get("AZURE_SUBSCRIPTION_ID", "fc4b39c5-adad-4de0-a91a-06dd08aa2
 RG = "rg-agt-agent-teams"
 VM = "vm-agt-agents"
 NSG = "nsg-agt-agents"
-FORWARDS = {p: p for p in (24560, 24562, 24960, 24962, 25360, 25362, 8080)}
+FORWARDS = {p: p for p in (24560, 24562, 24960, 24962, 25360, 25362,
+                             25760, 25762, 26160, 26162, 26560, 26562, 26960, 26962, 8080)}
 
 
 def az(*args: str) -> str:

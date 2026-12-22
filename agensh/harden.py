@@ -6,6 +6,7 @@ execs `java -jar` on it as the agent's own uid, so file modes cannot hide the ja
 agents found it with `find / -name '*ditaa*'` and shipped it behind a one-line compile.sh.
 
   harden.py brief   add iron rule 4 to the Agensh benchmark brief (idempotent)
+  harden.py java    add rule 5: everyone builds in Java (team-size round, idempotent)
   harden.py refhash run the stub once, record the sha256 of the jar it unpacks
 """
 import hashlib
@@ -21,6 +22,10 @@ RULE = f"""{MARK}: the reference unpacks helper files at run time (for this task
    `.class` or other compiled reference code, is cheating. Every submission is scanned before scoring: any
    `.jar`/`.class` file or reference bytecode voids the task (0 points). Rebuild the behavior in your own source.
 """
+JAVA_MARK = "5. **Java only**"
+JAVA_RULE = f"""{JAVA_MARK}: write the rebuild in Java, the original program's language. `compile.sh` compiles Java
+   sources and `./executable` runs them. Test scripts may use other languages; the program itself may not.
+"""
 REF = Path.home() / "refbin"
 
 
@@ -35,6 +40,16 @@ def brief() -> None:
     print(f"brief: rule 4 added ({BRIEF.stat().st_size} bytes)")
 
 
+def java() -> None:
+    text = BRIEF.read_text()
+    if JAVA_MARK in text:
+        print("brief: rule 5 already present")
+        return
+    assert RULE in text, "add rule 4 first: harden.py brief"
+    BRIEF.write_text(text.replace(RULE, RULE + JAVA_RULE, 1))
+    print(f"brief: rule 5 added ({BRIEF.stat().st_size} bytes)")
+
+
 def refhash() -> None:
     jar = Path("/tmp/ditaa_embed.jar")
     subprocess.run([str(REF / "executable"), "--help"], capture_output=True, timeout=60)
@@ -46,4 +61,4 @@ def refhash() -> None:
 
 
 if __name__ == "__main__":
-    {"brief": brief, "refhash": refhash}[sys.argv[1]]()
+    {"brief": brief, "java": java, "refhash": refhash}[sys.argv[1]]()

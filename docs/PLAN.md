@@ -1,5 +1,7 @@
 # Plan: Agent teams on Azure — Foundry + AI Gateway + Agensh
 
+> Run on 2026-12-20. The next round (1, 2, 4 and 8 agents) is in [TEAM-SIZE-PLAN.md](TEAM-SIZE-PLAN.md).
+
 Status: draft for owner review (2026-12-19). Nothing in this plan is deployed yet beyond the
 existing gateway demo (rg-aigw-demo).
 

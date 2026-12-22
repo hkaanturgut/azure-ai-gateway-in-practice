@@ -62,7 +62,23 @@ What it took to get there:
   [`agensh/gate.py`](agensh/gate.py).
 - **The cost limit never metered gpt-5.4-mini** (`$0` after ~39M input tokens).
 
-One task and one run each: a direction, not a statistic.
+One task and one run each: a direction, not a statistic. The solo agent wrote Java and the Codex team wrote Python, so
+the 3-point gap can't be credited to team size alone.
+
+## How many agents are worth it? (2026-12-21)
+
+Same task with **1, 2, 4 and 8 Codex agents**, all in Java, one after another, with the same 800K tokens/min limit each:
+
+| Agents | Final score | Model cost | Agents that pushed code | Agent time waiting for the model |
+|---|---|---|---|---|
+| 1 | 17.90% | $2.61 | 1 of 1 | 0% |
+| 2 | 17.24% | $3.20 | 1 of 2 | 4% |
+| 4 | **22.99%** | $4.27 | 1 of 4 | 33% |
+| 8 | no score (program waits ~20 s before exiting; tests timed out) | $5.34 | 3 of 8 | 57% |
+
+More agents didn't mean more shipped work, and the model quota capped the bigger teams. One run each.
+Details: [evidence/team-size/RESULTS.md](evidence/team-size/RESULTS.md). Plan and commands:
+[docs/TEAM-SIZE-PLAN.md](docs/TEAM-SIZE-PLAN.md).
 
 ## Layout
 
@@ -73,6 +89,8 @@ One task and one run each: a direction, not a statistic.
 | `tools/tunnel.py` | SSH port forwards to the dashboard, Gitea and Mattermost |
 | `tools/make_video.py` | Renders the video from the run logs (cards + replay), no screen capture |
 | `agensh/` | VM setup, worker images, run launcher, dashboard, hardening (`harden.py`, `watchdog.sh`, `gate.py`), analysis (`compare.py`, `timeline.py`, `worker_report.py`, `jarwatch.py`) |
+| `agensh/round.sh` | The team-size round: `loadtest.py`, then `sweep.py` (record, export, report) and `score-round.sh` |
+| `tests/` | Local checks for that tooling, no Azure needed: `python3 -m unittest discover tests` |
 | `evidence/agent-teams/` | Results, eval files, run timeline, dashboard snapshots |
 | `part1-gateway/` | Part 1: scripts, demo app, findings, evidence |
 | `tools/make_media.py` | Renders the narrated metrics video, blog screenshots and link-preview card. Edit the voice-over in [`video/narration.md`](video/narration.md) |
