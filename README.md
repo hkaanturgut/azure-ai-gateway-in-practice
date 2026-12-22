@@ -2,7 +2,7 @@
 
 A learning project in two parts, companion to the blog post
 [Agent teams on Azure](https://www.hkaanturgut.com/blog/azure-ai-gateway-in-practice/) and a
-[5-minute video](https://github.com/hkaanturgut/azure-ai-gateway-in-practice/releases/tag/agent-teams-video).
+[silent 5-minute video](https://github.com/hkaanturgut/azure-ai-gateway-in-practice/releases/tag/agent-teams-video).
 
 1. **[Part 1](part1-gateway/): Azure AI Gateway, hands on.** The standalone gateway
    (`Microsoft.ApiManagement/aigateways`, GA 2026-11-17) in front of two keyless Foundry regions:
@@ -12,9 +12,9 @@ A learning project in two parts, companion to the blog post
    [ProgramBench](https://github.com/facebookresearch/ProgramBench) task (rebuild `ditaa` from its binary):
    one Codex agent vs four Codex agents vs four Copilot CLI agents, same token rate.
 
-[![Watch the 5-minute video: replay of the agent runs](docs/media/video-poster.jpg)](https://www.hkaanturgut.com/blog/azure-ai-gateway-in-practice/#the-video)
+[![Watch the 96-second video: a narrated tour of the agent metrics dashboard](docs/media/video-poster.jpg)](https://www.hkaanturgut.com/blog/azure-ai-gateway-in-practice/#the-video)
 
-*Click to play in the browser (5 min, no sound).*
+*Click to play in the browser (96 seconds, AI voice-over).*
 
 > **Two products share the name.** "AI gateway in API Management" is a set of policies on the APIM
 > gateway. "Azure AI Gateway" is a separate resource with its own portal and CLI (`az aigateway`).
@@ -75,6 +75,7 @@ One task and one run each: a direction, not a statistic.
 | `agensh/` | VM setup, worker images, run launcher, dashboard, hardening (`harden.py`, `watchdog.sh`, `gate.py`), analysis (`compare.py`, `timeline.py`, `worker_report.py`, `jarwatch.py`) |
 | `evidence/agent-teams/` | Results, eval files, run timeline, dashboard snapshots |
 | `part1-gateway/` | Part 1: scripts, demo app, findings, evidence |
+| `tools/make_media.py` | Renders the narrated metrics video, blog screenshots and link-preview card. Edit the voice-over in [`video/narration.md`](video/narration.md) |
 | `tools/make_diagrams.py` | Draws the architecture diagrams in `docs/diagrams/` |
 | `docs/` | Plan, sources, APIM vs AI Gateway, diagrams |
 
